@@ -48,7 +48,7 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 
 Every entry in [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) follows this shape. Preserve it; new entries should match.
 
-```
+```markdown
 ### {Playa name} — {True name}
 - **Faction/nature:** {tribe/auspice or spirit nature}
 - **Role:** {what they do in the scenario}
@@ -64,7 +64,7 @@ The compendium opens with a "How to read each entry" line that re-states this sh
 
 Every entry in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) follows this shape:
 
-```
+```markdown
 ### N# — {Title}
 *Act {I/II/III} / {Location|Scene|Setpiece|Investigation|Revelation|Discovery|Choice|Crisis|Resolution|Denouement}.* {one-line summary}
 - **Function:** {reveal / choice / escalate / setpiece / etc.}. **In:** {N# list or (start)} — **Out:** {N# list or (end)}
@@ -97,7 +97,7 @@ Every entry in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) fo
 
 ## Skills available
 
-This repo is set up to use the user-global TTRPG-design skills. Each fires only when this file's frontmatter declares `ttrpg: true`.
+This repo bundles three TTRPG-design skills under [.claude/skills/](.claude/skills/) so they ship with the repo. Each fires only when this file's frontmatter declares `ttrpg: true`.
 
 - **`ttrpg-review-npcs`** — use when auditing [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) for entry-shape conformance, broken cross-references against the story-nodes file, voice drift, untied secrets, or stat-block gaps. Read-only / advisory.
 - **`ttrpg-setting-coherence`** — use **before** applying any substantive content edit, to check the change against the Locked Pillars and Cultural Care sections above. Returns APPROVED / APPROVED WITH NOTES / BLOCKED. Read-only / advisory.
