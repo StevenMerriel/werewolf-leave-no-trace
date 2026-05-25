@@ -13,12 +13,14 @@ Manages graph mechanics on a TTRPG scenario's story-nodes file: numbering, edges
 
 1. Read the project's `CLAUDE.md`. Parse the YAML frontmatter.
 2. If `ttrpg: true` is missing, **exit silently**. This skill does not run in non-TTRPG repos.
-3. Resolve `files.story_nodes` (required) and `files.npcs` (required for `Present:` validation and cross-file `Appears in` updates). If either is unset, report the missing key and exit.
+3. Resolve `files.story_nodes` (required), `files.npcs` (the index or single compendium), and `files.npcs_dir` (optional — directory of per-NPC entry files). At least one of `files.npcs` or `files.npcs_dir` must be set. If `files.story_nodes` is unset or both NPC keys are unset, report the missing key and exit.
 
 ## What to read before any operation
 
 - `files.story_nodes` — the whole file, including the `## GRAPH EDGE LIST` block at the end.
-- `files.npcs` — for `Present:` validation and the `Appears in` fields you may need to update.
+- The NPC entries — needed for `Present:` validation and for cross-file `Appears in` updates:
+  - **Directory layout** (preferred): every `*.md` in `files.npcs_dir` is a per-NPC entry. `Appears in` updates write to these per-entry files. The index at `files.npcs` is for context only — its summaries are status-level, not node-level, and do not need updating on `Appears in` changes.
+  - **Single-file layout** (legacy): `files.npcs` is the single compendium. `Appears in` updates rewrite the relevant entry block in place.
 - `## TTRPG: Story Graph` — node entry shape and declared invariants.
 - `## TTRPG: Editorial Conventions` — versioning and TO DO discipline.
 
@@ -31,7 +33,7 @@ Manages graph mechanics on a TTRPG scenario's story-nodes file: numbering, edges
 3. Assign the **next free N-number** in the file's sequence (don't reuse; don't gap).
 4. **Populate the declared node entry shape** verbatim (every field; mark empties with the conventional placeholder, never silently drop). For `In:` / `Out:` use real node IDs or `(start)` / `(end)`.
 5. **Update the `## GRAPH EDGE LIST` block.** Add every new edge the node introduces. Preserve the existing notation (e.g. `→` for hard edges, `⇢` for faint with a parenthetical). Read the block bottom-up to confirm it stays consistent with every node's `In:` / `Out:` fields.
-6. **Cross-file: update `Appears in` in the NPCs file** for every NPC listed in the new node's `Present:`. Insert the new node ID in their `Appears in` field. If an NPC is conditionally present (e.g. "Mardi (if alive)"), add the node ID with the same condition marker.
+6. **Cross-file: update each affected NPC's `Appears in`** — for every NPC listed in the new node's `Present:`, insert the new node ID in their `Appears in` field. Directory layout: edit each NPC's per-entry file under `files.npcs_dir`. Single-file layout: rewrite the entry block inside `files.npcs`. If an NPC is conditionally present (e.g. "Mardi (if alive)"), add the node ID with the same condition marker. The index file does **not** need updating for `Appears in` changes.
 7. **Verify invariants** declared in `## TTRPG: Story Graph` still hold after the addition. Common ones: three-clue redundancy chains for major reveals, act-boundary alignment, single-climax path to the terminus.
 8. **Editorial-conventions discipline:** bump the patch version on the affected file(s). If the file has a `## TO DO / OPEN QUESTIONS` checklist that the addition touches, update it (tick resolved items; add new items the change opened up).
 9. **Diff preview before writing.** Show every change as a unified diff. Wait for explicit user approval. Only then apply with the Edit tool.
@@ -41,7 +43,7 @@ Manages graph mechanics on a TTRPG scenario's story-nodes file: numbering, edges
 1. Compose with `ttrpg-setting-coherence` on the proposed move/removal. Stop on BLOCKED.
 2. **Rewrite the `## GRAPH EDGE LIST`** to reflect the change. Walk from `(start)` to `(end)` and confirm every node remains reachable from the climax / terminus.
 3. **Re-check three-clue redundancy.** If a removed/moved node was one of the three independent paths for a major reveal, the invariant is now broken — flag as BLOCKER and stop, surfacing which chain breaks.
-4. **Cross-file: update `Appears in` in the NPCs file** for every affected NPC — remove old node IDs, add new ones.
+4. **Cross-file: update each affected NPC's `Appears in`** — remove old node IDs, add new ones. Directory layout: edit each per-NPC file under `files.npcs_dir`. Single-file layout: rewrite the entry block inside `files.npcs`.
 5. Update every other node's `In:` / `Out:` fields that referenced the moved/removed node.
 6. Bump version; update TO DO checklist; diff preview; wait for approval; apply.
 
@@ -80,7 +82,7 @@ Conditions should reference a stated fact in another entry — don't invent trig
 
 ## Output format for diff previews
 
-```
+```markdown
 ## Proposed graph edit: {Add N20 | Move N12 | Remove N7 | …}
 
 ### Coherence verdict (from ttrpg-setting-coherence)

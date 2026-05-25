@@ -13,7 +13,7 @@ Read-only verdict on a proposed content change. Catches violations of locked des
 
 1. Read the project's `CLAUDE.md`. Parse the YAML frontmatter.
 2. If `ttrpg: true` is missing, **exit silently**. This skill does not run in non-TTRPG repos.
-3. Resolve `files.npcs`, `files.story_nodes`, optional `files.setting_dir`.
+3. Resolve `files.npcs`, optional `files.npcs_dir`, `files.story_nodes`, optional `files.setting_dir`.
 
 ## What to read
 
@@ -23,7 +23,11 @@ Read-only verdict on a proposed content change. Catches violations of locked des
   - `## TTRPG: Cultural Care` — guardrails.
   - `## TTRPG: NPC Entry Shape` and `## TTRPG: Story Graph` — for entity-shape consistency.
   - `## TTRPG: Editorial Conventions` — voice, dialect, versioning.
-- `files.npcs` and `files.story_nodes` — for entity-canon and per-entity voice calibrations declared in those files.
+- The NPC entries:
+  - If `files.npcs_dir` is set, the relevant per-NPC entry files in that directory (and the index at `files.npcs` for context).
+  - Otherwise `files.npcs` as a single compendium.
+  - Use these for entity-canon and per-entity voice calibrations.
+- `files.story_nodes` — for entity-canon and any voice calibrations declared in node `Notes:`.
 - Any `files.setting_dir` content.
 
 ## Verbatim-lock rule (the most important rule in this skill)
@@ -54,7 +58,7 @@ If the user wants to change a locked pillar, that is a separate conversation req
 
 A single, short report. Always lead with the verdict line.
 
-```
+```markdown
 ## Coherence Verdict: {APPROVED | APPROVED WITH NOTES | BLOCKED}
 
 ### Concerns

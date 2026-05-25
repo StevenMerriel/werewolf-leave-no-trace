@@ -7,17 +7,19 @@ description: Use when auditing a tabletop RPG scenario's NPC compendium for entr
 
 ## Overview
 
-Read-only audit of a TTRPG scenario's NPCs file against the project's declared conventions. Produces a grouped report; does not edit.
+Read-only audit of a TTRPG scenario's NPC entries against the project's declared conventions. Supports both layouts: per-NPC files in `files.npcs_dir` (preferred), or a single compendium file at `files.npcs` (legacy). Produces a grouped report; does not edit.
 
 ## Hard handshake (do this first; do not skip)
 
 1. Read the project's `CLAUDE.md`. Parse the YAML frontmatter.
 2. If `ttrpg: true` is missing, **exit silently** — do nothing, return nothing. This skill does not run in non-TTRPG repos.
-3. Resolve file paths from `files.npcs`, `files.story_nodes`, `files.pre_gens` (optional). If `files.npcs` is unset, report `MISSING: files.npcs not declared in CLAUDE.md frontmatter` and exit.
+3. Resolve file paths from `files.npcs` (index or single compendium), `files.npcs_dir` (optional directory of per-NPC entry files), `files.story_nodes`, and `files.pre_gens` (optional). If both `files.npcs` and `files.npcs_dir` are unset, report `MISSING: neither files.npcs nor files.npcs_dir declared in CLAUDE.md frontmatter` and exit.
 
 ## What to read
 
-- The NPCs file (`files.npcs`).
+- The NPC entries:
+  - **Directory layout** (preferred): if `files.npcs_dir` is set, every `*.md` file in that directory other than the index is a per-NPC entry. The file at `files.npcs` (typically the `README.md` inside that directory) is the human-readable index — used for Cat. 10 (index consistency), not as authoritative entry data.
+  - **Single-file layout** (legacy): if `files.npcs_dir` is unset, `files.npcs` is the single compendium file containing every entry as an H3 section.
 - The story-nodes file (`files.story_nodes`) — for cross-references.
 - The pre-gens file (`files.pre_gens`) — only if `system` is declared in frontmatter; used as the source of truth for mechanical conventions in use.
 - These prose sections of `CLAUDE.md` (each may be absent — tolerate missing sections, but say so in your report):
@@ -40,13 +42,14 @@ Run each category against every entry. If a category produces zero findings, say
 | 6 | **Cultural-care traps** | Read each entry through the named traps (e.g. saviourism, noble-savage, erasure). Flag any framing that risks a trap. Quote the rule from `## TTRPG: Cultural Care` you're invoking. |
 | 7 | **Locked-pillar consistency** | Flag any entry that softens, contradicts, or quietly reinterprets a Locked Pillar. Quote the pillar. |
 | 8 | **Stat-block gaps** | Only when `system` is declared. Compare any stat hints in NPC entries against the pre-gens file's stated conventions. Flag NPCs whose role implies mechanical engagement (combat, social challenges) but who have no stat notes at all. |
-| 9 | **Open TO DO items** | Surface unresolved items from the file's own `## TO DO / OPEN QUESTIONS` checklist as advisories — the audit's job is to remember them. |
+| 9 | **Open TO DO items** | Surface unresolved items from the index file's (or compendium's) own `## TO DO / OPEN QUESTIONS` checklist as advisories — the audit's job is to remember them. |
+| 10 | **Index ↔ entry consistency** (directory layout only) | Every link in the index points at an existing entry file; every entry file has a corresponding index summary in the correct category section; the index's restated entry-shape line matches `## TTRPG: NPC Entry Shape` in CLAUDE.md. |
 
 ## Output format
 
 A single Markdown report, sectioned by severity:
 
-```
+```markdown
 ## NPC Audit Report — {filename} (v{version})
 
 ### BLOCKERS

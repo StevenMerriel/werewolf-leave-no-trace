@@ -2,7 +2,8 @@
 ttrpg: true
 system: "Werewolf: The Apocalypse 5e"
 files:
-  npcs: Leave-No-Trace_NPCs.md
+  npcs: nonplayer_characters/README.md
+  npcs_dir: nonplayer_characters/
   story_nodes: Leave-No-Trace_Story-Nodes.md
   pre_gens: Leave-No-Trace_Pre-Gens.md
   setting_dir: setting/
@@ -18,10 +19,10 @@ This is **not a software codebase.** It is a tabletop RPG design project: *Leave
 
 ## Repository layout
 
-- [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) — NPC & spirit compendium (currently v0.3).
 - [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) — story-graph N1–N19, three clocks, three acts (currently v0.3).
 - [Leave-No-Trace_Pre-Gens.md](Leave-No-Trace_Pre-Gens.md) — pre-generated PCs (currently v0.1).
-- [nonplayer_characters/](nonplayer_characters/), [player_characters/](player_characters/), [pregenerated_character_options/](pregenerated_character_options/), [setting/](setting/), [story/](story/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
+- [nonplayer_characters/](nonplayer_characters/) — one file per NPC, plus a [README index](nonplayer_characters/README.md) with one-line summaries (currently v0.4). When adding an NPC, add both the file and the index entry.
+- [player_characters/](player_characters/), [pregenerated_character_options/](pregenerated_character_options/), [setting/](setting/), [story/](story/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
 - [.remember/](.remember/) — for the `remember` skill; gitignored.
 
 No commits yet; no PR/CI workflow established.
@@ -46,10 +47,13 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 
 ## TTRPG: NPC Entry Shape
 
-Every entry in [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) follows this shape. Preserve it; new entries should match.
+Every NPC entry lives in its own file under [nonplayer_characters/](nonplayer_characters/) and follows this shape. Preserve it; new entries should match.
 
 ```markdown
-### {Playa name} — {True name}
+# {Playa name} — {True name}
+
+*(optional GM meta-note in italics, e.g. "(run as a complication, not a thread)")*
+
 - **Faction/nature:** {tribe/auspice or spirit nature}
 - **Role:** {what they do in the scenario}
 - **Wants:** {their goal}
@@ -58,7 +62,9 @@ Every entry in [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) follows this sha
 - **Appears in:** {N# list} **Status:** {alive / active / dwindling / etc.} {optional note}
 ```
 
-The compendium opens with a "How to read each entry" line that re-states this shape; if that line changes, this section changes too.
+Spirits use `Nature:` instead of `Faction/nature:`. The Bunyip-echo entry includes an extra `Voice:` field for its locked voice calibration.
+
+The [nonplayer_characters/README.md](nonplayer_characters/README.md) is the human-readable index — one-line summary per NPC linked to its file. When you add an NPC, add both the file and the index entry; if you change a summary, keep it in sync with the entry it links to.
 
 ## TTRPG: Story Graph
 
@@ -99,7 +105,7 @@ Every entry in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) fo
 
 This repo bundles three TTRPG-design skills under [.claude/skills/](.claude/skills/) so they ship with the repo. Each fires only when this file's frontmatter declares `ttrpg: true`.
 
-- **`ttrpg-review-npcs`** — use when auditing [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) for entry-shape conformance, broken cross-references against the story-nodes file, voice drift, untied secrets, or stat-block gaps. Read-only / advisory.
+- **`ttrpg-review-npcs`** — use when auditing the NPC entries under [nonplayer_characters/](nonplayer_characters/) for entry-shape conformance, broken cross-references against the story-nodes file, voice drift, untied secrets, or stat-block gaps. Read-only / advisory.
 - **`ttrpg-setting-coherence`** — use **before** applying any substantive content edit, to check the change against the Locked Pillars and Cultural Care sections above. Returns APPROVED / APPROVED WITH NOTES / BLOCKED. Read-only / advisory.
 - **`ttrpg-story-graph-layout`** — use when adding, moving, or removing nodes in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md). Maintains the `GRAPH EDGE LIST` invariant, the three-clue redundancy chains, and `Present:` cross-references. Edit-capable; composes with `ttrpg-setting-coherence` before any write.
 
