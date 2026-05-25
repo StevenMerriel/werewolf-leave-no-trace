@@ -109,6 +109,8 @@ This repo bundles three TTRPG-design skills under [.claude/skills/](.claude/skil
 - **`ttrpg-setting-coherence`** — use **before** applying any substantive content edit, to check the change against the Locked Pillars and Cultural Care sections above. Returns APPROVED / APPROVED WITH NOTES / BLOCKED. Read-only / advisory.
 - **`ttrpg-story-graph-layout`** — use when adding, moving, or removing nodes in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md). Maintains the `GRAPH EDGE LIST` invariant, the three-clue redundancy chains, and `Present:` cross-references. Edit-capable; composes with `ttrpg-setting-coherence` before any write.
 
-## No tooling
+## Tooling
 
-There is no build, lint, test, or formatter — content is plain Markdown. The repo has no commits yet.
+- **Markdown linter:** [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) via [pre-commit](https://pre-commit.com), runs against staged Markdown files on every commit. Rules in [.markdownlint-cli2.jsonc](.markdownlint-cli2.jsonc); hook config in [.pre-commit-config.yaml](.pre-commit-config.yaml).
+- **One-time setup per clone:** `pip install pre-commit && pre-commit install` (or `brew install pre-commit && pre-commit install`).
+- No build, test, or formatter — content is plain Markdown.

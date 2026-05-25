@@ -1,0 +1,10 @@
+# pre-commit configuration for the Leave No Trace TTRPG scenario repo.
+# Setup (once per clone): `pip install pre-commit && pre-commit install`.
+# Rule config lives in .markdownlint-cli2.jsonc.
+repos:
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.18.1
+    hooks:
+      - id: markdownlint-cli2
+        name: markdownlint (markdown lint)
+        types: [markdown]

@@ -1,0 +1,24 @@
+// markdownlint-cli2 configuration for the Leave No Trace TTRPG scenario repo.
+// See https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md for rule docs.
+{
+  "config": {
+    // Prose lines run long in TTRPG writing — don't enforce a hard line length.
+    "MD013": false,
+    // Allow the same heading to appear in different files / sibling sections
+    // (e.g. each NPC entry's bullet labels, repeated `## TO DO` across docs).
+    "MD024": { "siblings_only": true },
+    // The living docs use an italic subtitle line directly below the H1
+    // (e.g. "*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.4.*").
+    // That pattern would trip MD036; it's deliberate, so disable the rule.
+    "MD036": false,
+    // The author's house style packs headings and lists flush with surrounding
+    // text. Markdown renders identically either way; don't enforce blank lines.
+    "MD022": false,
+    "MD032": false
+  },
+  "ignores": [
+    "node_modules/**",
+    ".git/**",
+    ".remember/**"
+  ]
+}
