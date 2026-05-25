@@ -1,0 +1,108 @@
+---
+ttrpg: true
+system: "Werewolf: The Apocalypse 5e"
+files:
+  npcs: Leave-No-Trace_NPCs.md
+  story_nodes: Leave-No-Trace_Story-Nodes.md
+  pre_gens: Leave-No-Trace_Pre-Gens.md
+  setting_dir: setting/
+---
+
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this repo is
+
+This is **not a software codebase.** It is a tabletop RPG design project: *Leave No Trace*, a 3-session scenario for **Werewolf: The Apocalypse 5th Edition** set at *Emberlight*, an invented regional burn festival in the Australian bush. The repo holds living design documents — there is no build, lint, test, or formatter to run.
+
+## Repository layout
+
+- [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) — NPC & spirit compendium (currently v0.3).
+- [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) — story-graph N1–N19, three clocks, three acts (currently v0.3).
+- [Leave-No-Trace_Pre-Gens.md](Leave-No-Trace_Pre-Gens.md) — pre-generated PCs (currently v0.1).
+- [nonplayer_characters/](nonplayer_characters/), [player_characters/](player_characters/), [pregenerated_character_options/](pregenerated_character_options/), [setting/](setting/), [story/](story/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
+- [.remember/](.remember/) — for the `remember` skill; gitignored.
+
+No commits yet; no PR/CI workflow established.
+
+## TTRPG: Locked Pillars
+
+These are inviolable. Do **not** soften, rephrase, or quietly reinterpret without explicit user direction.
+
+1. **Core question (verbatim, LOCKED):** *When peace depends on a silence, do you keep the peace or break the silence?*
+2. **Volunteer pups, not Wardens.** The PCs are new Garou who have *volunteered* to help the Wardens run the festival. They are outsiders to the moot's history — that's why they (not the Wardens) can break its silence. The third act escalates them into authority **by clear sight, not by rank**.
+3. **No saviour ending.** The founding wound is never *healed* by the players. The best outcome is: break the silence, name the wrong, relinquish self-appointed authority. No spirit grants the players absolution.
+
+## TTRPG: Cultural Care
+
+This story touches real, ongoing, painful Australian history. Handle with care, not for shock.
+
+- **Scope.** The moral reckoning is the **Garou's** — colonising tribes facing an inherited wrong. The story is **not** about Aboriginal people, does not depict them, and does not speak for them. Engagement is with history, land, spirits, and canon.
+- **Erasure guard.** The Bunyip **Garou tribe** was destroyed in canon; Aboriginal **peoples** are living and continuous. Hold that distinction in every line — the absence in the moot is a *Garou* absence.
+- **The three named traps** (watch for them constantly): **saviourism, noble-savage, erasure.**
+- **PC framing.** No PC appropriates Aboriginal culture; no PC is coded as Indigenous; no PC's arc is to "save" the wronged.
+- **Voice — the Old River Red Gum / Bunyip-echo.** *Dry, specific, prickly, angry — never serene mystical wisdom.* It witnesses, and may acknowledge being heard; it does **not** forgive or absolve.
+
+## TTRPG: NPC Entry Shape
+
+Every entry in [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) follows this shape. Preserve it; new entries should match.
+
+```
+### {Playa name} — {True name}
+- **Faction/nature:** {tribe/auspice or spirit nature}
+- **Role:** {what they do in the scenario}
+- **Wants:** {their goal}
+- **Hiding:** {what they conceal — often the entry's hook}
+- **Stat notes:** {optional W5 mechanical hints}
+- **Appears in:** {N# list} **Status:** {alive / active / dwindling / etc.} {optional note}
+```
+
+The compendium opens with a "How to read each entry" line that re-states this shape; if that line changes, this section changes too.
+
+## TTRPG: Story Graph
+
+Every entry in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) follows this shape:
+
+```
+### N# — {Title}
+*Act {I/II/III} / {Location|Scene|Setpiece|Investigation|Revelation|Discovery|Choice|Crisis|Resolution|Denouement}.* {one-line summary}
+- **Function:** {reveal / choice / escalate / setpiece / etc.}. **In:** {N# list or (start)} — **Out:** {N# list or (end)}
+- **Present:** {NPC list, optional}
+- **Clocks:** {affected clocks, optional}
+- **Notes:** {optional}
+```
+
+**Invariants the file must maintain:**
+
+- **Edge list at the bottom** under the heading `## GRAPH EDGE LIST` — a single-line edge-list expression (`N1→N2→N3 · N3→N4 · …`). It must be consistent with the `In:` / `Out:` fields of every node. Faint edges (e.g., a seeded reveal) use `⇢` with a parenthetical like `(faint)`.
+- **Three-clue redundancy.** Major reveals must have three independent paths. The file currently asserts two such chains, which must be preserved when editing:
+  - *Founding wound* (N8) via N7, N11, faint N3.
+  - *BSD scale* (N10) via N5, N9, N14.
+- **Act boundaries.** N1–N6 = Act I. N7–N14 = Act II. N15–N19 = Act III. The act headers (`## ACT I — …`) and node numbering must agree.
+
+**Deliberate placeholders** — do **not** quietly resolve these; surface them: the festival name, effigy name, exact site, scenario title; final names for *Old Smoke* and *the Deep*.
+
+## TTRPG: Editorial Conventions
+
+- **Australian English** spelling and idiom throughout.
+- **Living-doc pattern.** Every doc opens with a version line (`v0.x`) and closes with a `## TO DO / OPEN QUESTIONS` checklist. On a substantive change, **bump the patch version** and update the relevant checklist items (tick what's now resolved; add what the change opened up).
+- **Tone is calibrated per-spirit / per-NPC.** Honour the calibrations stated in their entries (e.g., the Bunyip-echo voice above; Cooee's "comic-eerie"; Sunny "everything hidden, magnetic"). When in doubt, match the entry; do not impose a generic register.
+
+## System notes (W:tA 5e)
+
+- Rage is auspice-determined at creation (Ahroun 5 / Galliard 4 / Philodox 3 / Theurge 2 / Ragabash 1).
+- Willpower = Composure + Resolve; Harmony defaults to 7 for Homid Garou; starting rank is **Cliath**; Renown starts at 1 in the auspice's primary category (Glory / Honor / Wisdom).
+- Keep any new mechanical content W5-conformant; the [Pre-Gens header](Leave-No-Trace_Pre-Gens.md) is the local source of truth for conventions in use.
+
+## Skills available
+
+This repo is set up to use the user-global TTRPG-design skills. Each fires only when this file's frontmatter declares `ttrpg: true`.
+
+- **`ttrpg-review-npcs`** — use when auditing [Leave-No-Trace_NPCs.md](Leave-No-Trace_NPCs.md) for entry-shape conformance, broken cross-references against the story-nodes file, voice drift, untied secrets, or stat-block gaps. Read-only / advisory.
+- **`ttrpg-setting-coherence`** — use **before** applying any substantive content edit, to check the change against the Locked Pillars and Cultural Care sections above. Returns APPROVED / APPROVED WITH NOTES / BLOCKED. Read-only / advisory.
+- **`ttrpg-story-graph-layout`** — use when adding, moving, or removing nodes in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md). Maintains the `GRAPH EDGE LIST` invariant, the three-clue redundancy chains, and `Present:` cross-references. Edit-capable; composes with `ttrpg-setting-coherence` before any write.
+
+## No tooling
+
+There is no build, lint, test, or formatter — content is plain Markdown. The repo has no commits yet.
