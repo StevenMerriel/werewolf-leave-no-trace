@@ -1,6 +1,8 @@
 # The Old River Red Gum / the Bunyip-echo
 
-- **Nature:** ancient land-spirit by the waterhole; centuries old; carries the memory of the destroyed Bunyip.
+*(great spirit; the pack is brought here at N8 — not casually encountered)*
+
+- **Nature:** ancient land-spirit at a small quiet waterhole at the edge of the grounds, well away from the billabong system that is the Beckoning Deep's body. Centuries old; carries the memory of the destroyed Bunyip.
 - **Role:** the moral heart; the deepest witness; delivers the founding-wound revelation.
 - **Voice:** dry, specific, prickly, *angry* — never serene mystical wisdom. It witnesses and may acknowledge being heard; it does **not** forgive or absolve the players.
 - **Wants:** to be remembered; the wound named.

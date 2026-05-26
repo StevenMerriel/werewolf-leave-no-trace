@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.4.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.5.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -10,9 +10,25 @@
 
 **Why volunteer pups, not Wardens:** a silence is kept by those trained to keep it; newcomers are who *can* break one. The third act must escalate the pups into authority by **clear sight**, not rank — the Wardens fall/falter, and the moot turns to the ones not implicated in the lie.
 
-**Open placeholders:** festival name, effigy name, exact site, scenario title; final names for *Old Smoke* and *the Deep*.
+**Open placeholders:** scenario title.
 
 Per-node entries live in this directory. Each follows the Story Graph entry shape declared in [../CLAUDE.md](../CLAUDE.md). The Mermaid graph below is the visual surface — click any node to jump to its file.
+
+---
+
+## Site
+
+Emberlight runs on a privately-leased patch of dusty bush in the Murray's catchment — northern Victoria / south-west New South Wales country, the kind of flat scrub broken by red gums where the river bends. **The river is the eastern boundary.** Most attendees never go down to it; the festival's life happens inland.
+
+Running parallel to the river is a chain of **billabongs** — slow-water anabranches that fill in flood and dry to cracked clay in summer. The biggest of them is **the Beckoning Deep's** remaining body; the smaller ones are her withdrawing fingers. The billabongs are also home to a working population of lesser spirits — frogs, water-skinks, dragonflies, magpie-geese, the cool dusk-air. They are *not* the Beckoning Deep herself, who is too vast and too quiet to address directly. They are who you talk to *about* her.
+
+The **Old River Red Gum** — the Bunyip-echo — stands far from the playa, far from the billabongs, at a small permanent waterhole the festival doesn't really use. Nobody passes it casually; the pack is brought there at N8. Like Old Smoke and the Beckoning Deep, the echo is a great spirit and a background presence — alien, slow, hard to read. Their wants are guessable in detail only by old Theurges (Nanna Static — and she falls at N6, severing that read).
+
+The **central effigy** — *the Drop-bear and the Tourist* — stands on a low rise in the middle of the playa, visible from every camp. The **Temple** is set further out, near the billabongs, on the path between the playa and the water — a quiet structure where attendees meditate, contemplate, leave notes, and on the final night watch all of it burn together. The Wardens' camp and Sprocket's logistics tent run along the gate road; **Sunny's camp** is south of the playa, away from the family-friendly stages; **Brandon's "Endron Experiential Activations"** tent is on the main concourse, hard to miss.
+
+**Dust and trucks.** Vehicles drag a pall every time they move. The Rangers run water trucks twice a day to keep it down — a quiet ongoing tableau, and a thematic mirror: the festival is asking the Beckoning Deep to do for free what the trucks are doing visibly.
+
+**The rains.** Rain is **not on a fixed schedule.** The cloud-front sits just inland and a competent pack can broker it. The lesser water-spirits in the billabongs can pass word to the Beckoning Deep; she can summon the rain — *if* she is asked, *if* the right offering is made, *if* her messengers feel listened to. Rain dampens the Fire Clock. But Old Smoke wants its fire, and the Effigy Burn is the pact's discharge: rain arriving before or during the burn risks cancelling the cleansing. The two great spirits' needs do not align — that is the player choice. *(Mechanic wiring into N13 / N16 is downstream work — TBD.)*
 
 ---
 
@@ -32,13 +48,13 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 
 ## BACKSTORY SPINE *(working model — confirm)*
 
-**Root cause — the Deep is exhausted from holding a silence.** The Wardens have run the moot the comfortable way: tilted toward water/growth/joy, leaning on the billabong-spirit **the Deep** to quietly soothe the angry and dry spirits — including whatever stirred after the Bunyip's destruction. The Deep faded not from neglect but from *overwork in service of a lie*. Cascade:
+**Root cause — the Beckoning Deep is exhausted from holding a silence.** The Wardens have run the moot the comfortable way: tilted toward water/growth/joy, leaning on the billabong-spirit **the Beckoning Deep** to quietly soothe the angry and dry spirits — including whatever stirred after the Bunyip's destruction. The Beckoning Deep faded not from neglect but from *overwork in service of a lie* — and the occasional drowned attendee whose loss the Wardens chose not to make a thing of. Cascade:
 
 - Lost pact-party → power vacuum → the jaggling **The Wait** rises and contests the pact (the immediate crack).
 - The deeper, longer-suppressed grievance over the Bunyip's destruction surfaces behind that crack (the founding wound).
 - Parched land → extreme fire danger → **Old Smoke** is hungry, hard to keep controlled.
 
-**Aggravators (what tips the Deep over *this year*):**
+**Aggravators (what tips the Beckoning Deep over *this year*):**
 
 - *Extraction (foreground):* a Pentex front (the same Wyrm-tendril as Brandon's "Endron" camp) drains the broader water system via data-centre cooling / fracking / irrigation. One enemy, two hands; a tangible investigation lead.
 - *Festival imprint (reserve for the "debris" discussion):* attendees leave no physical trace but a lasting spiritual one.
@@ -184,10 +200,10 @@ N1→N2→N3 · N3→N4 · N3→N5 · N3⇢N8 (faint) · N4→N6 · N5→N6 · N
 
 ## TO DO / OPEN QUESTIONS
 
-- [ ] Confirm the backstory spine (Deep exhausted by suppression; extraction aggravator).
 - [ ] Brainstorm the "debris of aggression" and the year's grievances (next turn).
-- [ ] Name the festival, effigy, scenario; final names for Old Smoke & the Deep.
+- [ ] Pick a final scenario title (still "Leave No Trace" working title).
 - [ ] Define the four moot tasks (T1–T4) in detail.
 - [ ] Detail the verdict options and costs at N15.
-- [ ] Confirm site flavour (forest+billabong vs. red-dirt edge).
 - [ ] Slot Mango's beats across N5 / N9 / N16.
+- [ ] Wire the rain mechanic into N13 (Fire Clock turns) and N16 (Effigy Burn) — offer, broker, cost, who Old Smoke holds it against.
+- [ ] Build out mid- and lower-level spirits — especially Australian spider-themed Weavers; the cicada/sub-bass spirit; the min-min light; the willy-willy; the lesser water-spirits who broker rain.

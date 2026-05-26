@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — NPC & Spirit Index
 
-*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.4.*
+*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.5.*
 
 **Core question (LOCKED):** *When peace depends on a silence, do you keep the peace or break the silence?*
 **Player framing:** the PCs are new Garou pups who have *volunteered* to help the Wardens run the festival — not Wardens themselves. This keeps them outsiders to the moot's history, which is why they (not the Wardens) can break its silence.
@@ -22,7 +22,7 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 - **[Cooee — the Greeter](cooee.md)** — a minor, joyful spirit manifesting as the gate-greeter. Comic-eerie; would grieve if the moot ended. *Active.*
 - **[Mango — Tahlia Soto](mango.md)** — kinfolk, Mardi's niece; first-time burner partying at Sunny's camp, sub-clock toward a First Change. *Alive, unravelling.*
 - **[Bishop — Asha Bishop](bishop.md)** — kinfolk Ranger and fire-watch — the two-clocks NPC. Has seen a Warden do something monstrous and said nothing. *Alive.*
-- **[Brandon — "Endron Experiential Activations"](brandon.md)** — human front for a Pentex subsidiary; visible face of the extraction draining the Deep. Funny first, sinister second. *Alive.*
+- **[Brandon — "Endron Experiential Activations"](brandon.md)** — human front for a Pentex subsidiary; visible face of the extraction draining the Beckoning Deep. Funny first, sinister second. *Alive.*
 
 ## Antagonists
 
@@ -30,8 +30,8 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 
 ## Spirits
 
-- **[The Wait — a jaggling](the-wait.md)** — jaggling risen into the role vacated by the Deep; the procedural crack with a legitimate grievance. *Active.*
-- **[The Deep — the billabong-spirit](the-deep.md)** — dwindled water-spirit, exhausted from holding a silence. The root cause; off-screen / backstory. *Dwindling.*
+- **[The Wait — a jaggling](the-wait.md)** — jaggling risen into the role vacated by the Beckoning Deep; the procedural crack with a legitimate grievance. *Active.*
+- **[The Beckoning Deep — the billabong-spirit](beckoning-deep.md)** — dwindled water-spirit, exhausted from holding a silence. *Beckons*: animals come to drink, some attendees have drowned over the years. The root cause; off-screen / backstory; reached only via lesser water-spirits. *Dwindling.*
 - **[Old Smoke — the bushfire spirit](old-smoke.md)** — the moot's keystone pact-party. Too powerful for the pups to negotiate directly; legible only through Nanna Static. *Bound, restless.*
 - **[The Old River Red Gum / the Bunyip-echo](old-river-red-gum.md)** — ancient land-spirit by the waterhole; carries the memory of the destroyed Bunyip. Witnesses; does not forgive or absolve. *Enduring.*
 

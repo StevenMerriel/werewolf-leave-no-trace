@@ -6,7 +6,7 @@
 
 **Personality.** Intense eye contact, soft voice, very still when she listens. Believes in plants the way other people believe in maths. Two volumes: warm-and-careful at the stall, scary-and-precise when she's angry. Tells stories about old women in her family that may or may not be true.
 
-**Why she volunteered.** Mardi's sept reached out — the Black Furies have few in this region and they wanted one of their own at Emberlight. Hex was going to come anyway. The Deep's billabong has been calling her dreams for months.
+**Why she volunteered.** Mardi's sept reached out — the Black Furies have few in this region and they wanted one of their own at Emberlight. Hex was going to come anyway. The Beckoning Deep's billabong has been calling her dreams for months.
 
 **Starting kit.**
 

@@ -50,7 +50,7 @@ All five auspices are covered; Theurge and Ragabash are doubled. All seven are H
 - *Felix already knows about the Bunyip.* → N8 lands harder, faster
 - *Tuesday has been selling festival debris to Endron.* → directly ties B-thread to Brandon/Pentex
 - *Sam has caught Mardi lying.* → N11 lands harder
-- *Andra has been dreamt-into by the Deep.* → N8/N17, possible alternative channel to the Deep
+- *Andra has been dreamt-into by the Beckoning Deep.* → N8/N17, possible alternative channel to her
 - *Saoirse is here to case Endron and may have crossed her own line once.* → direct lever on Brandon/Pentex B-thread, plus a frenzy-line in any direct action
 
 Each secret is a thread the *player* can pull when they're ready. None requires GM authority to surface.

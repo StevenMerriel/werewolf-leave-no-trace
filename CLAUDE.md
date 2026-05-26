@@ -132,7 +132,7 @@ Star markers (`★KEY REVELATION★`, `★KEY REVERSAL★`, `★KEY CHOICE★`, 
   - *BSD scale* (N10) via N5, N9, N14.
 - **Act boundaries.** N1–N6 = Act I. N7–N14 = Act II. N15–N19 = Act III. The act-grouped lists in the index (`## ACT I — …`), the Mermaid `subgraph`s, and the node numbering must agree.
 
-**Deliberate placeholders** — do **not** quietly resolve these; surface them: the festival name, effigy name, exact site, scenario title; final names for *Old Smoke* and *the Deep*.
+**Deliberate placeholders** — do **not** quietly resolve these; surface them. Currently open: the **scenario title** (still "Leave No Trace" working title). Already resolved and locked: festival name (*Emberlight*); effigy name (*the Drop-bear and the Tourist*); site flavour (dusty bush in the Murray catchment); great-spirit names (*Old Smoke*, *the Beckoning Deep*, *the Old River Red Gum / Bunyip-echo*).
 
 The [story/README.md](story/README.md) is the human-readable index — shared front matter (Setting / Premise / Locked core question), Session 0 & Cultural Care, the backstory spine, the clocks, the node legend, the Mermaid graph, the act-grouped node listings, the `GRAPH EDGE LIST`, and the TO DO. When adding a node, update the per-node file, the index's act-grouped list, the `GRAPH EDGE LIST`, and the Mermaid graph in one atomic change.
 

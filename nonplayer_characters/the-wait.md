@@ -1,6 +1,6 @@
 # The Wait — a jaggling
 
-- **Nature:** jaggling risen into the role vacated by **the Deep**.
+- **Nature:** jaggling risen into the role vacated by **the Beckoning Deep**.
 - **Role:** the procedural crack — its legitimate succession grievance is what lets the deeper, older suppressed grievance surface behind it.
 - **Wants:** recognition; renegotiation on its terms — or, denied, simply to break the terms.
 - **Hiding:** how far it will go; whether it accepts the BSDs' courtship.
