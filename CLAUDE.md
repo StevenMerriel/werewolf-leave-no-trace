@@ -5,7 +5,8 @@ files:
   npcs: nonplayer_characters/README.md
   npcs_dir: nonplayer_characters/
   story_nodes: Leave-No-Trace_Story-Nodes.md
-  pre_gens: Leave-No-Trace_Pre-Gens.md
+  pre_gens: pregenerated_character_options/README.md
+  pre_gens_dir: pregenerated_character_options/
   setting_dir: setting/
 ---
 
@@ -20,9 +21,9 @@ This is **not a software codebase.** It is a tabletop RPG design project: *Leave
 ## Repository layout
 
 - [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) — story-graph N1–N19, three clocks, three acts (currently v0.3).
-- [Leave-No-Trace_Pre-Gens.md](Leave-No-Trace_Pre-Gens.md) — pre-generated PCs (currently v0.1).
 - [nonplayer_characters/](nonplayer_characters/) — one file per NPC, plus a [README index](nonplayer_characters/README.md) with one-line summaries (currently v0.4). When adding an NPC, add both the file and the index entry.
-- [player_characters/](player_characters/), [pregenerated_character_options/](pregenerated_character_options/), [setting/](setting/), [story/](story/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
+- [pregenerated_character_options/](pregenerated_character_options/) — one file per pre-gen PC, plus a [README index](pregenerated_character_options/README.md) with the party-shape table, cross-party map, and designer notes (currently v0.2). When adding a pre-gen, add both the file and the table row.
+- [player_characters/](player_characters/), [setting/](setting/), [story/](story/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
 - [.remember/](.remember/) — for the `remember` skill; gitignored.
 
 No commits yet; no PR/CI workflow established.
@@ -65,6 +66,40 @@ Every NPC entry lives in its own file under [nonplayer_characters/](nonplayer_ch
 Spirits use `Nature:` instead of `Faction/nature:`. The Bunyip-echo entry includes an extra `Voice:` field for its locked voice calibration.
 
 The [nonplayer_characters/README.md](nonplayer_characters/README.md) is the human-readable index — one-line summary per NPC linked to its file. When you add an NPC, add both the file and the index entry; if you change a summary, keep it in sync with the entry it links to.
+
+## TTRPG: PC Entry Shape
+
+Every pre-generated PC lives in its own file under [pregenerated_character_options/](pregenerated_character_options/) and follows this shape. Preserve it; new entries should match.
+
+```markdown
+# {PLAYA} — {Real name}
+
+*{Tribe} · {Auspice} · {Breed} · {pronouns} · {age}*
+
+**Backstory.** {paragraph}
+
+**Personality.** {paragraph}
+
+**Why {pronoun} volunteered.** {paragraph}
+
+**Starting kit.**
+
+- **Rage X** · **Willpower Y** · **Harmony Z**
+- Signature Skills: ...
+- **Signature Gift:** ...
+- **Possession:** ...
+
+**Hooks.**
+
+- *To another PC:* ...
+- *To an NPC:* ...
+
+**Secret.** {paragraph}
+```
+
+The bold lead-ins (`**Backstory.**`, `**Personality.**`, etc.) are inline emphasis at the start of their paragraphs — not headings. The italic subtitle line directly under the H1 is the at-a-glance metadata.
+
+The [pregenerated_character_options/README.md](pregenerated_character_options/README.md) is the human-readable index — the *Party shape at a glance* table is the navigation surface (each playa name links to the per-PC file), plus the cross-party map, designer notes, and TO DO. When you add a pre-gen, add both the file and the table row.
 
 ## TTRPG: Story Graph
 

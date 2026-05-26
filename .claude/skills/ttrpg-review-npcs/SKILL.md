@@ -13,7 +13,7 @@ Read-only audit of a TTRPG scenario's NPC entries against the project's declared
 
 1. Read the project's `CLAUDE.md`. Parse the YAML frontmatter.
 2. If `ttrpg: true` is missing, **exit silently** — do nothing, return nothing. This skill does not run in non-TTRPG repos.
-3. Resolve file paths from `files.npcs` (index or single compendium), `files.npcs_dir` (optional directory of per-NPC entry files), `files.story_nodes`, and `files.pre_gens` (optional). If both `files.npcs` and `files.npcs_dir` are unset, report `MISSING: neither files.npcs nor files.npcs_dir declared in CLAUDE.md frontmatter` and exit.
+3. Resolve file paths from `files.npcs` (index or single compendium), `files.npcs_dir` (optional directory of per-NPC entry files), `files.story_nodes`, `files.pre_gens` (optional), and `files.pre_gens_dir` (optional directory of per-PC entry files). If both `files.npcs` and `files.npcs_dir` are unset, report `MISSING: neither files.npcs nor files.npcs_dir declared in CLAUDE.md frontmatter` and exit.
 
 ## What to read
 
