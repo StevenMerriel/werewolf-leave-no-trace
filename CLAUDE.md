@@ -4,7 +4,8 @@ system: "Werewolf: The Apocalypse 5e"
 files:
   npcs: nonplayer_characters/README.md
   npcs_dir: nonplayer_characters/
-  story_nodes: Leave-No-Trace_Story-Nodes.md
+  story_nodes: story/README.md
+  story_nodes_dir: story/
   pre_gens: pregenerated_character_options/README.md
   pre_gens_dir: pregenerated_character_options/
   setting_dir: setting/
@@ -20,10 +21,10 @@ This is **not a software codebase.** It is a tabletop RPG design project: *Leave
 
 ## Repository layout
 
-- [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) — story-graph N1–N19, three clocks, three acts (currently v0.3).
 - [nonplayer_characters/](nonplayer_characters/) — one file per NPC, plus a [README index](nonplayer_characters/README.md) with one-line summaries (currently v0.4). When adding an NPC, add both the file and the index entry.
 - [pregenerated_character_options/](pregenerated_character_options/) — one file per pre-gen PC, plus a [README index](pregenerated_character_options/README.md) with the party-shape table, cross-party map, and designer notes (currently v0.2). When adding a pre-gen, add both the file and the table row.
-- [player_characters/](player_characters/), [setting/](setting/), [story/](story/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
+- [story/](story/) — one file per node (N1–N19), plus a [README index](story/README.md) with the act-grouped node listing, the Mermaid story graph, the `GRAPH EDGE LIST`, and the backstory spine / clocks / cultural-care preamble (currently v0.4). When adding/moving/removing a node, update the per-node file, the index edge list, and the Mermaid graph in lockstep.
+- [player_characters/](player_characters/), [setting/](setting/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
 - [.remember/](.remember/) — for the `remember` skill; gitignored.
 
 No commits yet; no PR/CI workflow established.
@@ -103,26 +104,37 @@ The [pregenerated_character_options/README.md](pregenerated_character_options/RE
 
 ## TTRPG: Story Graph
 
-Every entry in [Leave-No-Trace_Story-Nodes.md](Leave-No-Trace_Story-Nodes.md) follows this shape:
+Every node lives in its own file under [story/](story/) and follows this shape. Preserve it; new nodes should match.
 
 ```markdown
-### N# — {Title}
+# N{N} — {Title}
+
 *Act {I/II/III} / {Location|Scene|Setpiece|Investigation|Revelation|Discovery|Choice|Crisis|Resolution|Denouement}.* {one-line summary}
+
 - **Function:** {reveal / choice / escalate / setpiece / etc.}. **In:** {N# list or (start)} — **Out:** {N# list or (end)}
 - **Present:** {NPC list, optional}
 - **Clocks:** {affected clocks, optional}
 - **Notes:** {optional}
 ```
 
-**Invariants the file must maintain:**
+Star markers (`★KEY REVELATION★`, `★KEY REVERSAL★`, `★KEY CHOICE★`, `★CLIMAX★`) stay in the H1 title alongside the node name.
 
-- **Edge list at the bottom** under the heading `## GRAPH EDGE LIST` — a single-line edge-list expression (`N1→N2→N3 · N3→N4 · …`). It must be consistent with the `In:` / `Out:` fields of every node. Faint edges (e.g., a seeded reveal) use `⇢` with a parenthetical like `(faint)`.
-- **Three-clue redundancy.** Major reveals must have three independent paths. The file currently asserts two such chains, which must be preserved when editing:
+**Three structural surfaces — must stay in lockstep:**
+
+1. **Per-node `In:` / `Out:` fields** — the authoritative record of each edge, declared in the per-node file under `story/`.
+2. **`## GRAPH EDGE LIST` block in [story/README.md](story/README.md)** — a single-line edge-list expression (`N1→N2→N3 · N3→N4 · …`). Must agree with every node's `In:` / `Out:`. Faint edges use `⇢` with a parenthetical like `(faint)`.
+3. **Mermaid `flowchart TD` block in the `## Story Graph` section of [story/README.md](story/README.md)** — the visual surface. One `subgraph` per act; `-->` for hard edges, `-.->|faint|` for faint edges; one `click N{N} "n{NN}-{slug}.md"` handler per node for navigation. Must agree with the edge list and with the per-node `In:` / `Out:` fields.
+
+**Other invariants:**
+
+- **Three-clue redundancy.** Major reveals must have three independent paths. Currently asserted in the index just below the `GRAPH EDGE LIST`:
   - *Founding wound* (N8) via N7, N11, faint N3.
   - *BSD scale* (N10) via N5, N9, N14.
-- **Act boundaries.** N1–N6 = Act I. N7–N14 = Act II. N15–N19 = Act III. The act headers (`## ACT I — …`) and node numbering must agree.
+- **Act boundaries.** N1–N6 = Act I. N7–N14 = Act II. N15–N19 = Act III. The act-grouped lists in the index (`## ACT I — …`), the Mermaid `subgraph`s, and the node numbering must agree.
 
 **Deliberate placeholders** — do **not** quietly resolve these; surface them: the festival name, effigy name, exact site, scenario title; final names for *Old Smoke* and *the Deep*.
+
+The [story/README.md](story/README.md) is the human-readable index — shared front matter (Setting / Premise / Locked core question), Session 0 & Cultural Care, the backstory spine, the clocks, the node legend, the Mermaid graph, the act-grouped node listings, the `GRAPH EDGE LIST`, and the TO DO. When adding a node, update the per-node file, the index's act-grouped list, the `GRAPH EDGE LIST`, and the Mermaid graph in one atomic change.
 
 ## TTRPG: Editorial Conventions
 

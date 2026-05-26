@@ -13,7 +13,7 @@ Read-only verdict on a proposed content change. Catches violations of locked des
 
 1. Read the project's `CLAUDE.md`. Parse the YAML frontmatter.
 2. If `ttrpg: true` is missing, **exit silently**. This skill does not run in non-TTRPG repos.
-3. Resolve `files.npcs`, optional `files.npcs_dir`, `files.story_nodes`, optional `files.setting_dir`.
+3. Resolve `files.npcs`, optional `files.npcs_dir`, `files.story_nodes`, optional `files.story_nodes_dir`, optional `files.setting_dir`.
 
 ## What to read
 
@@ -27,7 +27,10 @@ Read-only verdict on a proposed content change. Catches violations of locked des
   - If `files.npcs_dir` is set, the relevant per-NPC entry files in that directory (and the index at `files.npcs` for context).
   - Otherwise `files.npcs` as a single compendium.
   - Use these for entity-canon and per-entity voice calibrations.
-- `files.story_nodes` — for entity-canon and any voice calibrations declared in node `Notes:`.
+- The story nodes:
+  - If `files.story_nodes_dir` is set, the relevant per-node entry files in that directory (and the index at `files.story_nodes` for context — it carries the `GRAPH EDGE LIST`, Mermaid graph, and shared front matter).
+  - Otherwise `files.story_nodes` as a single compendium.
+  - Use these for entity-canon and any voice calibrations declared in node `Notes:`.
 - Any `files.setting_dir` content.
 
 ## Verbatim-lock rule (the most important rule in this skill)

@@ -13,14 +13,16 @@ Read-only audit of a TTRPG scenario's NPC entries against the project's declared
 
 1. Read the project's `CLAUDE.md`. Parse the YAML frontmatter.
 2. If `ttrpg: true` is missing, **exit silently** — do nothing, return nothing. This skill does not run in non-TTRPG repos.
-3. Resolve file paths from `files.npcs` (index or single compendium), `files.npcs_dir` (optional directory of per-NPC entry files), `files.story_nodes`, `files.pre_gens` (optional), and `files.pre_gens_dir` (optional directory of per-PC entry files). If both `files.npcs` and `files.npcs_dir` are unset, report `MISSING: neither files.npcs nor files.npcs_dir declared in CLAUDE.md frontmatter` and exit.
+3. Resolve file paths from `files.npcs` (index or single compendium), `files.npcs_dir` (optional directory of per-NPC entry files), `files.story_nodes` (index or single compendium), `files.story_nodes_dir` (optional directory of per-node entry files), `files.pre_gens` (optional), and `files.pre_gens_dir` (optional directory of per-PC entry files). If both `files.npcs` and `files.npcs_dir` are unset, report `MISSING: neither files.npcs nor files.npcs_dir declared in CLAUDE.md frontmatter` and exit.
 
 ## What to read
 
 - The NPC entries:
   - **Directory layout** (preferred): if `files.npcs_dir` is set, every `*.md` file in that directory other than the index is a per-NPC entry. The file at `files.npcs` (typically the `README.md` inside that directory) is the human-readable index — used for Cat. 10 (index consistency), not as authoritative entry data.
   - **Single-file layout** (legacy): if `files.npcs_dir` is unset, `files.npcs` is the single compendium file containing every entry as an H3 section.
-- The story-nodes file (`files.story_nodes`) — for cross-references.
+- The story nodes:
+  - **Directory layout** (preferred): if `files.story_nodes_dir` is set, every `*.md` file in that directory other than the index is a per-node entry. Use these to validate `Present:` ↔ `Appears in` cross-references. The file at `files.story_nodes` is the index containing the `GRAPH EDGE LIST`, the Mermaid graph, and shared front matter.
+  - **Single-file layout** (legacy): if `files.story_nodes_dir` is unset, `files.story_nodes` is the single compendium containing every node as an H3 section.
 - The pre-gens file (`files.pre_gens`) — only if `system` is declared in frontmatter; used as the source of truth for mechanical conventions in use.
 - These prose sections of `CLAUDE.md` (each may be absent — tolerate missing sections, but say so in your report):
   - `## TTRPG: NPC Entry Shape` — the canonical field list and order.
