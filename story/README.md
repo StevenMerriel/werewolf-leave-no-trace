@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.5.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.6.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -24,7 +24,7 @@ Running parallel to the river is a chain of **billabongs** — slow-water anabra
 
 The **Old River Red Gum** — the Bunyip-echo — stands far from the playa, far from the billabongs, at a small permanent waterhole the festival doesn't really use. Nobody passes it casually; the pack is brought there at N8. Like Old Smoke and the Beckoning Deep, the echo is a great spirit and a background presence — alien, slow, hard to read. Their wants are guessable in detail only by old Theurges (Nanna Static — and she falls at N6, severing that read).
 
-The **central effigy** — *the Drop-bear and the Tourist* — stands on a low rise in the middle of the playa, visible from every camp. The **Temple** is set further out, near the billabongs, on the path between the playa and the water — a quiet structure where attendees meditate, contemplate, leave notes, and on the final night watch all of it burn together. The Wardens' camp and Sprocket's logistics tent run along the gate road; **Sunny's camp** is south of the playa, away from the family-friendly stages; **Brandon's "Endron Experiential Activations"** tent is on the main concourse, hard to miss.
+The **central effigy** — *the Lyrebird* (mimicry-as-cover-for-the-deeper-thing) — stands on a low rise in the middle of the playa, visible from every camp. The **Temple** is set further out, near the billabongs, on the path between the playa and the water — a quiet structure where attendees meditate, contemplate, leave notes, and on the final night watch all of it burn together. The Wardens' camp and Sprocket's logistics tent run along the gate road; **Sunny's camp** is south of the playa, away from the family-friendly stages; **Brandon's "Endron Experiential Activations"** tent is on the main concourse, hard to miss.
 
 **Dust and trucks.** Vehicles drag a pall every time they move. The Rangers run water trucks twice a day to keep it down — a quiet ongoing tableau, and a thematic mirror: the festival is asking the Beckoning Deep to do for free what the trucks are doing visibly.
 
@@ -46,20 +46,53 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 
 ---
 
-## BACKSTORY SPINE *(working model — confirm)*
+## BACKSTORY SPINE
 
-**Root cause — the Beckoning Deep is exhausted from holding a silence.** The Wardens have run the moot the comfortable way: tilted toward water/growth/joy, leaning on the billabong-spirit **the Beckoning Deep** to quietly soothe the angry and dry spirits — including whatever stirred after the Bunyip's destruction. The Beckoning Deep faded not from neglect but from *overwork in service of a lie* — and the occasional drowned attendee whose loss the Wardens chose not to make a thing of. Cascade:
+**Root cause — the Beckoning Deep is exhausted, and the Wardens have been failing in three escalating ways.** The Wardens have run the moot the comfortable way: tilted toward water/growth/joy, leaning on the billabong-spirit **the Beckoning Deep** to quietly soothe the angry and dry spirits — including whatever stirred after the Bunyip's destruction. The Beckoning Deep faded not from neglect but from *overwork in service of a lie*.
+
+Compounding the original silence, the Wardens have layered three escalating compromises:
+
+1. **The slip.** They have slipped on environmental stewardship for years — out-resourced by irrigation expansion, climate change, and Pentex/Endron extraction; failing to lobby for environmental flows; failing to monitor the river. Not solely their fault, but the steady erosion they could have fought harder and didn't.
+2. **The drift.** The pact's possession terms (brief, listed, consensual rides during festival hours) have quietly softened year by year. Longer rides. Looser consent. The list informally extended. Some attendees go home subtly different.
+3. **The cover-up.** Three drownings at the billabong over six years. The Beckoning Deep, in her desperation, *beckoned*. The Wardens covered the deaths up because investigation would have exposed everything else. The second and third happened on their watch and they did not warn anyone. A small cairn at the billabong — three stones high — marks all three.
+
+**Cascade from the Beckoning Deep's decline:**
 
 - Lost pact-party → power vacuum → the jaggling **The Wait** rises and contests the pact (the immediate crack).
 - The deeper, longer-suppressed grievance over the Bunyip's destruction surfaces behind that crack (the founding wound).
 - Parched land → extreme fire danger → **Old Smoke** is hungry, hard to keep controlled.
 
-**Aggravators (what tips the Beckoning Deep over *this year*):**
+**The Effigy Burn as accounting.** Each year the Wardens have used the cleansing burn to discharge the year's accumulated harm — including the drift, the cover-up, and the spiritual evidence of their compromises. The cleansing is real but it has also been the silence-maker; each year's hidden harm vanishes into smoke. This is the system the players will, by Act III, hold in their hands.
 
-- *Extraction (foreground):* a Pentex front (the same Wyrm-tendril as Brandon's "Endron" camp) drains the broader water system via data-centre cooling / fracking / irrigation. One enemy, two hands; a tangible investigation lead.
-- *Festival imprint (reserve for the "debris" discussion):* attendees leave no physical trace but a lasting spiritual one.
+**Aggravators this year:** Pentex/Endron extraction continuing; the festival imprint accumulating; the BSDs have found the seam and are exploiting it.
 
 **Reframe note:** the cycle-imbalance theme is about the *Wardens'* partiality (always choosing the pleasant half), NOT a lost age of Indigenous harmony.
+
+---
+
+## FESTIVAL SCHEDULE (5 days → 3 sessions)
+
+Days are clock segments, not scene quotas. Play the beats; time-skip the rest.
+
+- **Day 1 — Gates / Arrival** *(Session 1)* — N1 arrival; brief intro to Wardens' camp; settle in; tone.
+- **Day 2 — The Opening Moot** *(Session 1)* — N2 full briefing with task-list; atmosphere/explore montage; N3 opening moot at Werewolfing Hour; N4 jaggling's move; N5 camp rumours; N6 a Warden falls (late-night cliffhanger).
+- **Day 3 — The Long Middle** *(Session 2)* — investigation, the camp, the waterhole, the midpoint reveal. Densest day.
+- **Day 4 — The Effigy Burn** *(Session 3)* — climax begins; Werewolfing Hour into night.
+- **Day 5 — The Temple Burn** *(Session 3)* — the moot's judgment, resolution, decompression.
+
+---
+
+## WEREWOLFING HOUR
+
+A daily structural rhythm. The festival's tone and the rules of play shift across the day.
+
+- **Day** — logistics, social, festival-running. Veil is tighter; partial forms are riskier; tasks happen with mundane care.
+- **Late afternoon** — tensions rise; briefings; prep.
+- **Werewolfing Hour (sunset to ~9pm)** — the moot quickens, spirits stir, sanctioned rides begin. Partial transformations become much safer: between lights, costumes, and altered states the Veil reads partial Crinos as elaborate costume or shared hallucination. This is the players' permission window to lean into primal forms.
+- **Night proper** — the festival peaks, deep weirdness lands; action concentrates here.
+- **Dawn / late** — cleanup; quieter scenes; secret meetings; the world re-establishes.
+
+Tasks map onto this naturally: T3 is primarily Werewolfing Hour onward; T4 spikes at twilight into night; T2 is poetically a twilight task; T1 plays out in daytime and escalates by evening if neglected.
 
 ---
 
@@ -68,9 +101,68 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 Advance whether or not the players act. Keep visible (the What/Where/When handout doubles as a countdown).
 
 - **Moot Clock** — time until the moot must close cleanly (Temple burn, Day 5).
-- **Fire Clock** — rising fire danger; tied to Old Smoke's pact. A total fire ban blocking the Effigy Burn = no cleansing, and Old Smoke may burn uncontrolled.
+- **Fire Clock** — rising fire danger; a forecast wind change. A *threat*, not a guarantee — advances based on player-influenceable events. If a total fire ban blocks the Effigy Burn, the cleansing fails — and Old Smoke may take its burn uncontrolled.
 - **Infection Clock** — the BSD camp's spread; corrupted attendees, feral-pest Banes, consumed Warden time.
 - **First Change Clock (Mango)** — fed by the Infection Clock; if ignored she Changes in the Effigy Burn crowd (N16).
+
+---
+
+## THE FOUR MOOT TASKS
+
+The players' concrete work. Each task does double duty: it's the job, and it's a vector toward the founding wound and the Wardens' compromises.
+
+### T1 — Settle a totem dispute (social/diplomacy)
+
+*Camp Pavlova vs. Camp Drop Bear.* Drop Bear staged a "drop bear attack" prank too close to Pavlova's meringue throne; an attendee panicked and ruined the throne. The humans are sulking; the totem-spirits — Pavlova's fluffy excess-spirit, Drop Bear's trickster fear-spirit — are escalating. Under the petty dispute sits a real question about what the festival is *for* (joy vs. transgression).
+
+- **Discharges:** petty aggression.
+- **Shine angles:** Philodox/Children of Gaia mediation; Galliard charm; Ragabash investigation of what really happened; Glass Walker rebuild of the throne; Ahroun if the spirits go physical.
+- **Secret-vector:** Pavlova's totem mentions a third camp that used to be on this site years ago — went home and "weren't quite themselves." (Soul-skim foreshadow.)
+- **Live demo:** Mardi resolves a small piece in front of the players at N3 to model the work.
+
+### T2 — Escort Wanderlight (ritual/emotional)
+
+A fading light-spirit born from a long-ago bushfire; the post-fire regrowth patches that sustained it are gone (development, drought). It has asked to be escorted through the Gauntlet for a final rest. Sad-sweet tone; Wanderlight is opinionated, fussy, obscurely referenced, demands a specific song at its going, and wants to leave a small gift behind to someone present. Best handled at twilight.
+
+- **Discharges:** grief.
+- **Shine angles:** Theurge for the ritual; Galliard for the song; Fianna/Red Talon for finding the right place in the bush; Bone Gnawer for the gift; Ahroun guarding the procession.
+- **Secret-vector:** Wanderlight may mention older Garou not in current records (Bunyip foreshadow), or remark kindly that "the water used to come up to *here*" (Deep foreshadow).
+
+### T3 — Possession patrol (extraction/patrol)
+
+The pact permits brief, consensual, listed partial-possession during Werewolfing Hour. Players carry the official roster and patrol for overstays, unsanctioned riders, or possession without true consent. Chaperones, not exorcists.
+
+- **Discharges:** spirit-overstays and possession-related harm.
+- **Session 1 examples (the drift, not yet pathology):** Cooee overstaying with a willing greeter; a dance-spirit in a barefoot burner six hours deep; an *unfamiliar* rider (first whiff of BSD reach); a burner *requesting* a ride.
+- **Shine angles:** Theurge to assess rides; social work with possessed attendees (Children of Gaia, Bone Gnawer); Ragabash tracking unsanctioned riders to source; Ahroun for the feral ones.
+- **Secret-vector:** the briefed limits are *wide*. Checked against what the Old River Red Gum thinks they should be, there's a gap. The Wardens have softened the rules and didn't tell the volunteers.
+
+### T4 — Boundary watch (guard/vigil)
+
+The Gauntlet is thin around the old waterhole and the Old River Red Gum. The pact's old terms designate this area, during certain hours, as one where any human who crosses is "free game" for spirit interaction — a phrasing the Wardens have papered over with paths, signs, and ranger patrols. Players patrol, redirect lost burners, watch the trees.
+
+- **Discharges:** prevents new harm being added.
+- **What's there:** the Old River Red Gum (a faint clue toward the founding wound for a respectful PC); the billabong drawn back from its banks; the cairn (three stones — the drownings); veterans' stories about *that one year*.
+- **Shine angles:** Ahroun/Get of Fenris for breakthroughs; Ragabash/Shadow Lord intercepting wanderers; Fianna/Red Talon in the bush; Theurge for what speaks from the trees.
+- **Secret-vector:** the *site* of the Wardens' worst compromises. The cairn alone — if a player asks Mardi about it — opens the whole thing.
+
+### The mechanism: tasks → debris → burn
+
+- Each task done cleanly discharges its category of debris.
+- Each task left undone loads its debris into the effigy at N16.
+- If too much remains, the burn cannot clear the load — meaning the moot can't close clean *and* previous years' hidden harm becomes visible too. The Wardens have been balancing the books with fire every year. Players holding the books at N15 is the central agency moment.
+
+---
+
+## FESTIVAL SHINE MOMENTS
+
+Non-task beats to drop in when a player needs the spotlight.
+
+- **Feral-pest Bane skirmishes** — cane toad and feral-cat Banes spilling from Sunny's camp, especially at Werewolfing Hour. Quick combat. Ahroun bread-and-butter.
+- **Endron infiltration** — Brandon's "brand activation" is doing something water-related (the extraction draining the Beckoning Deep). Sneaky/social sub-quest.
+- **Sprocket's generator problem** — a Weaver spirit has nested in the power grid and is getting territorial. Glass Walker tech-shine.
+- **Galliard moments** — story-circles; a song requested at a camp fire; a tale that buys standing with veteran burners.
+- **Bishop's callouts** — fire risk patrols; a heatstroke case; a snake under a tent. Survival skills, and builds the Bishop relationship.
 
 ---
 
@@ -194,16 +286,18 @@ Edge style: solid `-->` is a hard edge; dashed `-.->|faint|` is a faint / seeded
 
 N1→N2→N3 · N3→N4 · N3→N5 · N3⇢N8 (faint) · N4→N6 · N5→N6 · N4→N7 · N5→N9 · N6→N7 · N6→N9 · N7→N8 · N7→N11 · N9→N10 · N9→N11 · N8→N12 · N10→N12 · N11→N12 · N7→N14 · N10→N14 · N12→N13 · N12→N14 · N13→N15 · N14→N15 · N15→N16→N17→N18→N19
 
-**Three-clue redundancy:** Founding wound (N8) via N7, N11, faint N3 ✔ · BSD scale (N10) via N5, N9, N14 ✔
+**Three-clue redundancy:** Founding wound (N8) via N7, N11, faint N3 ✔ · BSD scale (N10) via N5, N9, N14 ✔ · Wardens' compromises (N11) via T3 drift gap, T4 cairn, the Asking Partner (optional) ✔
 
 ---
 
 ## TO DO / OPEN QUESTIONS
 
-- [ ] Brainstorm the "debris of aggression" and the year's grievances (next turn).
+- [ ] Brainstorm specific contents of the year's "debris" pile per task.
 - [ ] Pick a final scenario title (still "Leave No Trace" working title).
-- [ ] Define the four moot tasks (T1–T4) in detail.
-- [ ] Detail the verdict options and costs at N15.
+- [ ] Confirm Nanna Static as the Warden who falls in N6.
+- [ ] Detail the costs and consequences of each of the four verdict paths at N15.
 - [ ] Slot Mango's beats across N5 / N9 / N16.
-- [ ] Wire the rain mechanic into N13 (Fire Clock turns) and N16 (Effigy Burn) — offer, broker, cost, who Old Smoke holds it against.
-- [ ] Build out mid- and lower-level spirits — especially Australian spider-themed Weavers; the cicada/sub-bass spirit; the min-min light; the willy-willy; the lesser water-spirits who broker rain.
+- [ ] Decide whether to feature the Asking Partner in S1 or only later.
+- [ ] Wire the rain-brokering mechanic into N13 (Fire Clock turns) and N16 (Effigy Burn) — offer, broker, cost, who Old Smoke holds it against.
+- [ ] Brainstorm spider-themed Weaver spirits (deferred thread).
+- [ ] Build out N4–N19 with the thirteen-section template as table-prep approaches.
