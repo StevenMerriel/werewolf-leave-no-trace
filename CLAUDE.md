@@ -52,7 +52,7 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 Every NPC entry lives in its own file under [nonplayer_characters/](nonplayer_characters/) and follows this shape. Preserve it; new entries should match.
 
 ```markdown
-# {Playa name} — {True name}
+# {Playa name} — {True name} {optional ★structural★ marker}
 
 *(optional GM meta-note in italics, e.g. "(run as a complication, not a thread)")*
 
@@ -61,12 +61,17 @@ Every NPC entry lives in its own file under [nonplayer_characters/](nonplayer_ch
 - **Wants:** {their goal}
 - **Hiding:** {what they conceal — often the entry's hook}
 - **Stat notes:** {optional W5 mechanical hints}
-- **Appears in:** {N# list} **Status:** {alive / active / dwindling / etc.} {optional note}
+- **Identifying:** {visual / vocal / behavioural descriptors that make the NPC recognisable at the table}
+- **Voice:** {optional; for spirits and NPCs with locked tonal calibrations}
+- **Appears in:** {N# list, T-task list, "shine moments", or "recurring"} **Status:** {alive / active / dwindling / etc.} {optional note}
+- **Structural use:** {required only for ★structural★ entries — explains what plot work the NPC does and why a GM should plan around them}
 ```
 
-Spirits use `Nature:` instead of `Faction/nature:`. The Bunyip-echo entry includes an extra `Voice:` field for its locked voice calibration.
+**Spirits** use `Nature:` instead of `Faction/nature:`. The Bunyip-echo and a few other spirits include an explicit `Voice:` field for locked tonal calibrations.
 
-The [nonplayer_characters/README.md](nonplayer_characters/README.md) is the human-readable index — one-line summary per NPC linked to its file. When you add an NPC, add both the file and the index entry; if you change a summary, keep it in sync with the entry it links to.
+**★structural★ marker.** Append `★structural★` to the H1 title for entries that carry plot weight beyond texture — characters who unlock specific clues, embody a structural mechanic, or whose absence in a scene changes the play. Mark sparingly. Every ★structural★ entry must include a `Structural use:` bullet explaining the plot work.
+
+The [nonplayer_characters/README.md](nonplayer_characters/README.md) is the human-readable index — one-line summary per NPC linked to its file. The index may use H3 sub-headings inside H2 category sections to group entries by camp or function (e.g. `### Greeters & Crew`, `### Camp Pavlova`, `### Sunny's camp`). When you add an NPC, add both the file and the index entry; if you change a summary, keep it in sync with the entry it links to.
 
 ## TTRPG: PC Entry Shape
 
