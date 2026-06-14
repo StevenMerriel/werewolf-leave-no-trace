@@ -12,7 +12,7 @@
 
 **Open placeholders:** scenario title.
 
-Per-node entries live in this directory. Each follows the Story Graph entry shape declared in [../CLAUDE.md](../CLAUDE.md). The Mermaid graph below is the visual surface — click any node to jump to its file.
+Per-node entries live in this directory. Each follows the Story Graph entry shape declared in [../CLAUDE.md](../CLAUDE.md). The Mermaid graph below is the visual surface — click any node to jump to its file. For richly prepped nodes (full table-prep depth), copy the thirteen-section extended template at [`_node-template.md`](_node-template.md) into the per-node file and fill it in; the template is optional, the headline block is not.
 
 ---
 

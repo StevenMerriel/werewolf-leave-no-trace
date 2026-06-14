@@ -136,6 +136,17 @@ Star markers (`★KEY REVELATION★`, `★KEY REVERSAL★`, `★KEY CHOICE★`, 
 
 The [story/README.md](story/README.md) is the human-readable index — shared front matter (Setting / Premise / Locked core question), Session 0 & Cultural Care, the backstory spine, the clocks, the node legend, the Mermaid graph, the act-grouped node listings, the `GRAPH EDGE LIST`, and the TO DO. When adding a node, update the per-node file, the index's act-grouped list, the `GRAPH EDGE LIST`, and the Mermaid graph in one atomic change.
 
+## TTRPG: Node Detail Template
+
+Per-node files can be richly prepped using a thirteen-section extended template, kept as [story/_node-template.md](story/_node-template.md). The template covers everything a GM wants at the table for a high-prep node: scene snapshot, opening read-aloud, setting palette, beats, NPC engagement, foreshadow inventory, FAQ, Gift opportunities, Form & Veil considerations, Rage triggers, transition, pacing markers, GM notes.
+
+- **The headline block** (`# N{N} — {Title}` plus the italic Act/Type subtitle and the `Function:` / `In:` / `Out:` / `Present:` / `Clocks:` / `Notes:` bullets) is **mandatory** — every node has at least this, because the story-graph skill reads it and the `GRAPH EDGE LIST` invariants depend on it.
+- **The thirteen extended sections are optional.** Use them when a node is being prepped for actual play and the GM needs depth. Drop sections that don't apply — the template is not a checklist that must be filled.
+- **When to grow a node from headline-only to full template:** when you're sitting down to prep a specific table session and you need the texture. Skeleton nodes far from prep are fine as headline-only.
+- **The template is a starting point.** Copy `story/_node-template.md` into the per-node file and fill it in. Don't link to or reference the template from the per-node file — pull the structure in.
+
+The skills (`ttrpg-story-graph-layout` in particular) only care about the headline block. The extended sections live alongside but don't change the graph mechanics.
+
 ## TTRPG: Editorial Conventions
 
 - **Australian English** spelling and idiom throughout.
