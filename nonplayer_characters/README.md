@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — NPC & Spirit Index
 
-*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.7.*
+*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.8.*
 
 **Core question (LOCKED):** *When peace depends on a silence, do you keep the peace or break the silence?*
 **Player framing:** the PCs are new Garou pups who have *volunteered* to help the Wardens run the festival — not Wardens themselves. This keeps them outsiders to the moot's history, which is why they (not the Wardens) can break its silence.
@@ -25,15 +25,15 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 - **[Bishop — Asha Bishop](bishop.md)** — kinfolk Ranger lead and fire-watch — the two-clocks NPC. Has seen a Warden do something monstrous and said nothing. *Alive.*
 - **[Marlowe — Sergeant Marlowe](marlowe.md)** — human; Bishop's junior Ranger. Observant, dry; keeps a notebook of weird stuff she's never asked Bishop about. *Alive.*
 
-### Camp Pavlova *(T1)*
+### Camp Pavlova *([T1](../moot_tasks/t1-the-drop.md))*
 
 - **[Eggshell — Hazel Whitmore](eggshell.md)** — human camp lead; built the meringue throne by hand for tonight's debut. Wants a heartfelt apology *and* the throne rebuilt.
-- **[Frangelico — Marcus Tan](frangelico.md)** — Pavlova veteran; tries to insert himself into the mediation.
+- **[Frangelico — Marcus Tan](frangelico.md)** — Pavlova veteran; tries to insert himself into the mediation. Secret-keeper: co-rigged the prank.
 
-### Camp Drop Bear *(T1)*
+### Camp Drop Bear *([T1](../moot_tasks/t1-the-drop.md))*
 
 - **[Tooth — refuses to give his real name](tooth.md)** — camp lead, permanently in character; will only respond inside the drop-bear cosmology.
-- **[Joey — Devi Ranganathan](joey.md)** — Drop Bear quartermaster; the one who can speak normally when Tooth can't.
+- **[Joey — Devi Ranganathan](joey.md)** — Drop Bear quartermaster; the one who can speak normally when Tooth can't. Secret-keeper: shoved the Pavlova kin into the throne.
 
 ### Sunny's camp
 
@@ -71,8 +71,8 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 ### Task-specific spirits
 
 - **[Wanderlight — a fading light-spirit](wanderlight.md)** *(T2)* — small light-spirit born from a long-ago bushfire; has asked to go home. Opinionated, fussy, sweet underneath. *Fading.*
-- **[Pavlova's totem](pavlovas-totem.md)** *(T1)* — fluffy excess-spirit; fond of softness, easily offended. Remembers Camp Bottlebrush.
-- **[Drop Bear's totem](drop-bears-totem.md)** *(T1)* — trickster fear-spirit; wants to scare and delight.
+- **[Floss — Camp Pavlova's totem-spirit ★structural★](pavlovas-totem.md)** *(T1)* — fluffy excess-spirit; rewards Recognition not Sympathy; carries the Bottlebrush memory (faint BSD-scale clue on T1's truth-naming path).
+- **[Bristle — Camp Drop Bear's totem-spirit](drop-bears-totem.md)** *(T1)* — trickster fear-spirit; rewards Play not Earnestness; thinks Floss is precious.
 
 ### Sanctioned joy-spirits (T3 patrol roster, beyond Cooee)
 

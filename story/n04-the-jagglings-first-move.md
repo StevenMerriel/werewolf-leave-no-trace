@@ -3,7 +3,7 @@
 *Act I / Scene.* The Wait refuses a term: the old pact bound its predecessor (the Beckoning Deep), not it. The procedural crack opens, and the pups are pulled into the gap as impartial mediators.
 
 - **Function:** inciting incident; escalate; player-as-mediator agency beat. **In:** N3 — **Out:** N6, N7
-- **Present:** The Wait, Mardi, Sprocket, Nanna Static, Drone, Old River Red Gum (silent), Pavlova's totem and Drop Bear's totem (*if* T1 has been touched), wallaby-totem (fallback), assembled spirits. Optional: Bunker (glimpsed at the moot edge).
+- **Present:** The Wait, Mardi, Sprocket, Nanna Static, Drone, Old River Red Gum (silent), [Floss](../nonplayer_characters/pavlovas-totem.md) and [Bristle](../nonplayer_characters/drop-bears-totem.md) (*if* [T1](../moot_tasks/t1-the-drop.md) has been touched), wallaby-totem (fallback), assembled spirits. Optional: Bunker (glimpsed at the moot edge).
 - **Clocks:** Moot Clock advances. Fire Clock may register if Old Smoke is implicated by the proposed terms. The pups' proposal sets a deadline-clock that will run through Acts I/II.
 - **Notes:** This is the *keystone agency scene* of Session 1 — N3 was about cosmology, N4 is about responsibility. Day 2 daytime choices (especially T1's resolution) bleed into the spirits' positions here.
 
@@ -35,7 +35,7 @@ At Werewolfing Hour Day 2, the Wardens convene the formal hearing the Wait deman
 - The billabong visibly *lower* than yesterday — fresh mud lines, a heron stepping awkwardly where the water was
 - The Old River Red Gum — still, silent, watching; bark hanging in longer strips, somehow
 - Assembled spirits in a wider arc than at N3; some of them you don't recognise; a few you do (the wallaby-totem, the drifting lights)
-- If T1 has been touched: **Pavlova's totem** (a fluffy soft-edged presence; sweet things taste sweeter where she is) and **Drop Bear's totem** (the prickle at the back of your neck) at the inner edge of the arc, *as far apart from each other as politeness allows*
+- If T1 has been touched: **Floss** (a fluffy soft-edged presence; sweet things taste sweeter where she is) and **Bristle** (the prickle at the back of your neck) at the inner edge of the arc, *as far apart from each other as politeness allows*
 - The Wait at the *centre*, not the margin. Composed. Patient. Already speaking before Mardi reaches the centre — but only with its silence.
 - Smell: old water, eucalyptus oil, smoke from the brazier (no open fire), faint ozone, *something colder* — like a fridge left ajar
 - The festival's distant bass attenuated to a heartbeat
@@ -118,7 +118,7 @@ Sample beats for the GM to mix:
 >
 > *"On the older silence — that is a matter for a longer hearing than this one. The hearing does not deny its existence. The hearing does not affirm its scope. The witnesses note the gesture."*
 
-The spirits stir. **Pavlova's totem** (if present): *"Reasonable. The pact has been softened a thousand times in a thousand small ways. Let the layers stand."* **Drop Bear's totem** (if present): *"Bad law is bad law. The Wait sees the cracks. The trickster sees the cracks first."* They are formally polite. They are also visibly disagreeing.
+The spirits stir. **Floss** (if present): *"Reasonable, my dears. The pact has been softened a thousand times in a thousand small ways. Let the layers stand."* **Bristle** (if present): *"Bad law's bad law, mate. The Wait sees the cracks. The trickster sees the cracks first."* They are formally polite. They are also visibly disagreeing.
 
 The Wait does not respond directly to Mardi. It *waits*.
 
@@ -248,14 +248,14 @@ More vocal than at N3. The cicada-pitch shifts a quarter-tone *into* tense momen
 
 Silent. **If the pup chooses option D**, the Old River Red Gum *may speak* — see Option D pathway below. Otherwise, watches.
 
-### Pavlova's totem and Drop Bear's totem (if T1 touched)
+### Floss and Bristle (the camp totems — if T1 touched)
 
-See the T1-outcome matrix in §7. Both speak in B4 reactions and in B7's questioning phase. They have *opposing positions* on the Wait:
+See the T1-outcome matrix in §7. Full entries: [Floss](../nonplayer_characters/pavlovas-totem.md) (Pavlova's totem; ★structural★), [Bristle](../nonplayer_characters/drop-bears-totem.md) (Drop Bear's totem). Both speak in B4 reactions and in B7's questioning phase. They have *opposing positions* on the Wait:
 
-- **Pavlova's totem** sides with **the Wardens' interpretation** — order, layers, accumulated softening. Suspicious of the Wait's challenge.
-- **Drop Bear's totem** sides with **the Wait** — cracks, fresh eyes, the trickster's gift for seeing through pact-skin. Supports the challenge.
+- **Floss** sides with **the Wardens' interpretation** — order, layers, accumulated softening. Suspicious of the Wait's challenge.
+- **Bristle** sides with **the Wait** — cracks, fresh eyes, the trickster's gift for seeing through pact-skin. Supports the challenge.
 
-Their weight at the hearing depends on how the pups treated them in T1.
+Their weight at the hearing depends on how the pups treated them in T1. *Note: their N4 positions deliberately invert their T1 emotional registers — Floss-the-softness becomes Floss-the-order-keeper here, Bristle-the-trickster becomes Bristle-the-cracksman. The inversion is the point: who they back depends on what's threatened, and what's threatened at N4 is the pact's surface order.*
 
 ### The wallaby-totem (T1-untouched fallback)
 
@@ -285,13 +285,15 @@ On the path back. Doesn't address the pups; lets them address her. Plant for the
 
 ### T1-outcome matrix (the load-bearing variable)
 
+See [`../moot_tasks/t1-the-drop.md`](../moot_tasks/t1-the-drop.md) §Outcome matrix for the T1-side of the same wiring.
+
 | T1 state at N4 | Who makes the mediator-nomination | Camp totems at the hearing | Effect on the pup's proposals |
 |---|---|---|---|
-| Resolved cleanly, even-handed truce | Either camp totem (GM's choice) | Both present; both supportive | Both totems back the pup's proposal weight in the room |
-| Resolved cleanly, favoured Pavlova | **Pavlova's totem** | Pavlova actively backs; Drop Bear neutral-respectful | Pavlova's voice carries on Wardens-favourable proposals (A/B/E/F) |
-| Resolved cleanly, favoured Drop Bear | **Drop Bear's totem** | Drop Bear actively backs; Pavlova neutral-respectful | Drop Bear's voice carries on Wait-favourable proposals (A/C/D) |
-| Botched / made things worse | **The wallaby-totem** | Both present but **undermining**; will openly disagree with the pup | Proposals carry less weight; The Wait may dismiss them |
-| Untouched / not yet attempted | **The wallaby-totem** (or **Mardi**) | Camp totems *absent* (still arguing) | Cleaner scene; pup gets nominated without camp politics |
+| **Good truce — truth named** (Frangelico exposed, Tooth's apology committed, throne underway, *the rig wasn't malicious* named aloud) | Either Floss or Bristle (GM's choice) | Both present; both supportive; **Floss may quietly cite Bottlebrush mid-hearing** if relevant | Both totems back the pup's proposal weight in the room |
+| **Favoured Pavlova** | **Floss** | Floss actively backs; Bristle neutral-respectful, slightly sulky | Floss's voice carries on Wardens-favourable proposals (A/B/E/F) |
+| **Favoured Drop Bear** | **Bristle** | Bristle actively backs; Floss withdrawn — *silent throughout, won't speak even if addressed* | Bristle's voice carries on Wait-favourable proposals (A/C/D); Pavlova-side voice is *missing* from the room |
+| **Botched / silence-and-fudge** | **The wallaby-totem** | Both present but **polite-cool, undermining**; will openly disagree with the pup; **the spirit-side has read the pups as silence-keepers** — *carries to N17* | Proposals carry less weight; The Wait may dismiss them; Mardi notices the spirit-side mood and her composure thins by a notch |
+| **Untouched / not yet attempted** | **The wallaby-totem** (or **Mardi**) | Camp totems *absent* (still arguing) | Cleaner scene; pup gets nominated without camp politics |
 
 ### Specific PC moves
 
@@ -323,7 +325,7 @@ Same baseline as N3 — the moot space is veiled by other means; the festival's 
 
 - **Homid:** respectful default for the formal hearing.
 - **Glabro:** acceptable; neutral.
-- **Hispo / Lupus:** allowed; the camp totems may find it slightly amusing (Drop Bear's totem especially); Pavlova's totem will sniff. Not a violation.
+- **Hispo / Lupus:** allowed; the camp totems may find it slightly amusing (Bristle especially); Floss will sniff. Not a violation.
 - **Crinos during the hearing:** *serious procedural breach.* The Wait acknowledges, slowly: *"You bring your weight to the centre. The hearing notes it."* — the spirits remember. The PC's standing as mediator (if applicable) collapses; another pup is nominated instead. If the mediator-pup is the one who shifts, the proposal's weight is halved before they speak.
 - **The mediator pup shifting mid-proposal:** very bad. The Wait may withdraw consent to mediation entirely.
 

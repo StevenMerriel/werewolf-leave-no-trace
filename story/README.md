@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.8.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.9.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -77,7 +77,7 @@ Compounding the original silence, the Wardens have layered three escalating comp
 Days are clock segments, not scene quotas. Play the beats; time-skip the rest.
 
 - **Day 1 — Gates and the Opening Moot** *(Session 1)* — N1 mid-afternoon arrival; N2 briefing at the Wardens' camp late afternoon; N3 the opening moot at Werewolfing Hour. The day closes late-night after N3, the pups carrying weight back to camp.
-- **Day 2 — The Crack and the Cliffhanger** *(Session 1)* — daylight work on the task-list (T1 mediation, T3/T4 patrols, T2 prep); N5 camp rumours surface; N4 the jaggling's move at Werewolfing Hour; N6 a Warden falls (late-night cliffhanger).
+- **Day 2 — The Crack and the Cliffhanger** *(Session 1)* — daylight work on the task-list ([T1 mediation](../moot_tasks/t1-the-drop.md), T3/T4 patrols, T2 prep); N5 camp rumours surface; N4 the jaggling's move at Werewolfing Hour; N6 a Warden falls (late-night cliffhanger).
 - **Day 3 — The Long Middle** *(Session 2)* — investigation, the camp, the waterhole, the midpoint reveal. Densest day.
 - **Day 4 — The Effigy Burn** *(Session 3)* — climax begins; Werewolfing Hour into night.
 - **Day 5 — The Temple Burn** *(Session 3)* — the moot's judgment, resolution, decompression.
@@ -115,11 +115,13 @@ The players' concrete work. Each task does double duty: it's the job, and it's a
 
 ### T1 — Settle a totem dispute (social/diplomacy)
 
-*Camp Pavlova vs. Camp Drop Bear.* Drop Bear staged a "drop bear attack" prank too close to Pavlova's meringue throne; an attendee panicked and ruined the throne. The humans are sulking; the totem-spirits — Pavlova's fluffy excess-spirit, Drop Bear's trickster fear-spirit — are escalating. Under the petty dispute sits a real question about what the festival is *for* (joy vs. transgression).
+**Full prep:** [moot_tasks/t1-the-drop.md](../moot_tasks/t1-the-drop.md).
+
+*Camp Pavlova vs. Camp Drop Bear.* A flour-burst Drop Bear prank gone sideways — rigged as a self-effigy joke on Tooth, accidentally hit Eggshell's meringue throne mid-trike-ride, broke the centrepiece spire in the scuffle that followed. The humans are in grievance; the totem-spirits — **Floss** (Pavlova's fluffy excess-spirit; ★structural★) and **Bristle** (Drop Bear's trickster fear-spirit) — are escalating. Under the petty dispute sits a real question about what the festival is *for* (joy vs. transgression), and a low-stakes rehearsal of the scenario's central question (silence vs truth).
 
 - **Discharges:** petty aggression.
-- **Shine angles:** Philodox/Children of Gaia mediation; Galliard charm; Ragabash investigation of what really happened; Glass Walker rebuild of the throne; Ahroun if the spirits go physical.
-- **Secret-vector:** Pavlova's totem mentions a third camp that used to be on this site years ago — went home and "weren't quite themselves." (Soul-skim foreshadow.)
+- **Shine angles:** Ahroun breaks up the brawl; Ragabash lifts Frangelico's secret (co-rigged) or Joey's secret (shoved first); Theurge senses both totems and installs the *camps-have-spirits* pattern; a crafty PC repairs the throne; Philodox/Galliard host the joint sit-down. (Philodox/Galliard get their main shine at N3/N4; T1 deliberately spotlights the auspices that don't.)
+- **Secret-vector:** **Floss** surfaces the **Bottlebrush memory** at T1's good-truce close — a camp from years back went home not-quite-themselves, the same path Sunny walks now. (Faint redundancy edge into the BSD-scale chain — see the redundancy footnote above.)
 - **Live demo:** Mardi resolves a small piece in front of the players at N3 to model the work.
 
 ### T2 — Escort Wanderlight (ritual/emotional)
@@ -214,7 +216,7 @@ The visual node-and-edge map lives in its own file: **[graph.md](graph.md)**. It
 
 N1→N2→N3 · N3→N4 · N3→N5 · N3⇢N8 (faint) · N4→N6 · N5→N6 · N4→N7 · N5→N9 · N6→N7 · N6→N9 · N7→N8 · N7→N11 · N9→N10 · N9→N11 · N8→N12 · N10→N12 · N11→N12 · N7→N14 · N10→N14 · N12→N13 · N12→N14 · N13→N15 · N14→N15 · N15→N16→N17→N18→N19
 
-**Three-clue redundancy:** Founding wound (N8) via N7, N11, faint N3 ✔ · BSD scale (N10) via N5, N9, N14 ✔ · Wardens' compromises (N11) via T3 drift gap, T4 cairn, the Asking Partner (optional) ✔
+**Three-clue redundancy:** Founding wound (N8) via N7, N11, faint N3 ✔ · BSD scale (N10) via N5, N9, N14 — *faint redundancy via [T1 good-truce → Floss surfaces Bottlebrush](../moot_tasks/t1-the-drop.md), which primes Mango at N5 and reads the camp engine earlier at N9* ✔ · Wardens' compromises (N11) via T3 drift gap, T4 cairn, the Asking Partner (optional) ✔
 
 ---
 

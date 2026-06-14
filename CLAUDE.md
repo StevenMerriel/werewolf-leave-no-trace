@@ -8,6 +8,8 @@ files:
   story_nodes_dir: story/
   pre_gens: pregenerated_character_options/README.md
   pre_gens_dir: pregenerated_character_options/
+  moot_tasks: moot_tasks/README.md
+  moot_tasks_dir: moot_tasks/
   setting_dir: setting/
 ---
 
@@ -23,7 +25,8 @@ This is **not a software codebase.** It is a tabletop RPG design project: *Leave
 
 - [nonplayer_characters/](nonplayer_characters/) — one file per NPC, plus a [README index](nonplayer_characters/README.md) with one-line summaries (currently v0.4). When adding an NPC, add both the file and the index entry.
 - [pregenerated_character_options/](pregenerated_character_options/) — one file per pre-gen PC, plus a [README index](pregenerated_character_options/README.md) with the party-shape table, cross-party map, and designer notes (currently v0.2). When adding a pre-gen, add both the file and the table row.
-- [story/](story/) — one file per node (N1–N19), plus a [README index](story/README.md) with the act-grouped node listing, the Mermaid story graph, the `GRAPH EDGE LIST`, and the backstory spine / clocks / cultural-care preamble (currently v0.4). When adding/moving/removing a node, update the per-node file, the index edge list, and the Mermaid graph in lockstep.
+- [story/](story/) — one file per node (N1–N19), plus a [README index](story/README.md) with the act-grouped node listing, the `GRAPH EDGE LIST`, and the backstory spine / clocks / cultural-care preamble (currently v0.9). The Mermaid story graph is split out into [`story/graph.md`](story/graph.md). When adding/moving/removing a node, update the per-node file, the index edge list, and the Mermaid graph in lockstep.
+- [moot_tasks/](moot_tasks/) — one file per prepped Moot Task (T1–T4), plus a [README index](moot_tasks/README.md) (currently v0.1). Per-task files are optional — the headline overview in [`story/README.md`](story/README.md) under `## THE FOUR MOOT TASKS` is the GM minimum; prep per-task files as table-prep approaches. T1 (`t1-the-drop.md`) is the first prepped entry. T-task outcomes feed forward into story nodes (most consequentially T1 → N4 via the spirit-court).
 - [player_characters/](player_characters/), [setting/](setting/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
 - [.remember/](.remember/) — for the `remember` skill; gitignored.
 
@@ -140,6 +143,31 @@ Star markers (`★KEY REVELATION★`, `★KEY REVERSAL★`, `★KEY CHOICE★`, 
 **Deliberate placeholders** — do **not** quietly resolve these; surface them. Currently open: the **scenario title** (still "Leave No Trace" working title). Already resolved and locked: festival name (*Emberlight*); effigy name (*the Lyrebird* — mimicry-as-cover-for-the-deeper-thing); site flavour (dusty bush in the Murray catchment); great-spirit names (*Old Smoke*, *the Beckoning Deep*, *the Old River Red Gum / Bunyip-echo*).
 
 The [story/README.md](story/README.md) is the human-readable index — shared front matter (Setting / Premise / Locked core question), Session 0 & Cultural Care, the backstory spine, the clocks, the node legend, the Mermaid graph, the act-grouped node listings, the `GRAPH EDGE LIST`, and the TO DO. When adding a node, update the per-node file, the index's act-grouped list, the `GRAPH EDGE LIST`, and the Mermaid graph in one atomic change.
+
+## TTRPG: Moot Task Entry Shape
+
+Every prepped Moot Task entry lives in its own file under [moot_tasks/](moot_tasks/) and follows this shape. Preserve it; new entries should match.
+
+```markdown
+# T{N} — {Title}
+
+*{Daypart / timing context}.* {one-line summary}
+
+- **Function:** {what plot work this task does in the scenario}.
+- **Camps/parties:** {who's involved on the human side}.
+- **Spirits:** {totems / spirits and their roles}.
+- **Outcomes:** {short list of outcome states, or pointer to outcome matrix inline below}.
+- **Feeds into:** {N# nodes this task's outcome affects, and how}.
+- **Present:** {NPC list, optional}.
+- **Clocks:** {affected clocks, optional}.
+- **Notes:** {optional}.
+```
+
+The headline block above is **mandatory** if the task gets a per-file prep. The thirteen-section extended template (see [`story/_node-template.md`](story/_node-template.md)) carries through unchanged for richly prepped tasks; copy it into the per-task file and fill it in (numbering can start fresh as §1–§13 or extend with task-specific reference sections such as §Drop Bear cosmology, §What actually happened, §Outcome matrix — see [`moot_tasks/t1-the-drop.md`](moot_tasks/t1-the-drop.md) for the worked example).
+
+**Optional per-task prep is the norm.** Most tasks live as the paragraph-tier overview in [`story/README.md`](story/README.md) under `## THE FOUR MOOT TASKS` until the GM is sitting down to prep that session. Grow a task from overview to prepped file when (a) the task carries structural weight at a specific node — T1's outcome-matrix wires directly into N4; (b) the task has its own cosmology / vocabulary / setpiece worth pre-loading; or (c) the table session is imminent.
+
+The [moot_tasks/README.md](moot_tasks/README.md) is the human-readable index — one-line summary per task linked to its file (or to the `story/README.md` overview section for unprepped tasks). When you add a prepped per-task file, update both the file and the index entry.
 
 ## TTRPG: Node Detail Template
 
