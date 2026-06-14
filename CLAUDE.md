@@ -128,7 +128,7 @@ Star markers (`★KEY REVELATION★`, `★KEY REVERSAL★`, `★KEY CHOICE★`, 
 
 1. **Per-node `In:` / `Out:` fields** — the authoritative record of each edge, declared in the per-node file under `story/`.
 2. **`## GRAPH EDGE LIST` block in [story/README.md](story/README.md)** — a single-line edge-list expression (`N1→N2→N3 · N3→N4 · …`). Must agree with every node's `In:` / `Out:`. Faint edges use `⇢` with a parenthetical like `(faint)`.
-3. **Mermaid `flowchart TD` block in the `## Story Graph` section of [story/README.md](story/README.md)** — the visual surface. One `subgraph` per act; `-->` for hard edges, `-.->|faint|` for faint edges; one `click N{N} "n{NN}-{slug}.md"` handler per node for navigation. Must agree with the edge list and with the per-node `In:` / `Out:` fields.
+3. **Mermaid `flowchart TD` block in [story/graph.md](story/graph.md)** — the visual surface, in its own file alongside the index. One `subgraph` per act; `-->` for hard edges, `-.->|faint|` for faint edges; one `click N{N} "n{NN}-{slug}.md"` handler per node for navigation. Must agree with the edge list and with the per-node `In:` / `Out:` fields.
 
 **Other invariants:**
 

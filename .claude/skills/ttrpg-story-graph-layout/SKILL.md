@@ -18,8 +18,8 @@ Manages graph mechanics on a TTRPG scenario's story nodes (per-node files in `fi
 ## What to read before any operation
 
 - The story nodes — three structural surfaces (per the `## TTRPG: Story Graph` declaration):
-  - **Directory layout** (preferred): every `*.md` in `files.story_nodes_dir` is a per-node entry. New nodes are written as new files here. `In:` / `Out:` updates rewrite the per-node file in place. The index at `files.story_nodes` carries the `GRAPH EDGE LIST` block, the Mermaid `flowchart` (in a `## Story Graph` section), the act-grouped node listing, and the shared front matter.
-  - **Single-file layout** (legacy): `files.story_nodes` is the single compendium containing every node as an H3 section *and* the `GRAPH EDGE LIST` block at the bottom.
+  - **Directory layout** (preferred): every `*.md` in `files.story_nodes_dir` is a per-node entry except for the index and the graph file. New nodes are written as new files here. `In:` / `Out:` updates rewrite the per-node file in place. The index at `files.story_nodes` carries the `GRAPH EDGE LIST` block, the act-grouped node listing, and the shared front matter. The Mermaid `flowchart` lives in a sibling file — by convention `graph.md` in the same directory as the index (`{files.story_nodes_dir}/graph.md`).
+  - **Single-file layout** (legacy): `files.story_nodes` is the single compendium containing every node as an H3 section *and* the `GRAPH EDGE LIST` block at the bottom; no separate graph file.
 - The NPC entries — needed for `Present:` validation and for cross-file `Appears in` updates:
   - **Directory layout** (preferred): every `*.md` in `files.npcs_dir` is a per-NPC entry. `Appears in` updates write to these per-entry files. The index at `files.npcs` is for context only — its summaries are status-level, not node-level, and do not need updating on `Appears in` changes.
   - **Single-file layout** (legacy): `files.npcs` is the single compendium. `Appears in` updates rewrite the relevant entry block in place.
@@ -37,7 +37,7 @@ Manages graph mechanics on a TTRPG scenario's story nodes (per-node files in `fi
    - **Directory layout:** create a new file at `files.story_nodes_dir`/`n{NN}-{kebab-title}.md` (zero-padded). The H1 is `# N{N} — {Title}`; star markers stay in the title.
    - **Single-file layout:** insert a new H3 block at the correct position inside `files.story_nodes`.
 5. **Update the `## GRAPH EDGE LIST` block** in the index (directory layout) or at the bottom of the compendium (single-file). Add every new edge the node introduces. Preserve the existing notation (`→` hard, `⇢` faint with a parenthetical). Read the block bottom-up to confirm it stays consistent with every node's `In:` / `Out:` fields.
-6. **Update the Mermaid `flowchart` block** (directory layout only) inside the `## Story Graph` section of the index:
+6. **Update the Mermaid `flowchart` block** (directory layout only) in the sibling graph file (`{files.story_nodes_dir}/graph.md`):
    - Add the new node declaration inside the appropriate act `subgraph`: `N{N}["N{N} — {Short Title}"]`.
    - Add every new edge: `-->` for hard edges, `-.->|faint|` for faint.
    - Add a `click N{N} "n{NN}-{kebab-title}.md"` navigation handler.
@@ -63,7 +63,7 @@ Manages graph mechanics on a TTRPG scenario's story nodes (per-node files in `fi
 1. No composition needed.
 2. Parse every node's `In:` and `Out:` fields. Directory layout: walk every `*.md` in `files.story_nodes_dir`. Single-file layout: parse each H3 block in `files.story_nodes`.
 3. Reconstruct the edge list from the per-node fields. Compare to the `## GRAPH EDGE LIST` block (in the index for directory layout, at the bottom of the compendium for single-file). Report any drift.
-4. **Three-surface consistency check** (directory layout): parse the Mermaid `flowchart` in the index's `## Story Graph` section. Verify every Mermaid edge corresponds to an entry in the `GRAPH EDGE LIST` and to a per-node `In:` / `Out:` field, and vice versa. Verify every Mermaid `click` handler points at a file that exists. Report any drift across the three surfaces.
+4. **Three-surface consistency check** (directory layout): parse the Mermaid `flowchart` in `{files.story_nodes_dir}/graph.md`. Verify every Mermaid edge corresponds to an entry in the `GRAPH EDGE LIST` and to a per-node `In:` / `Out:` field, and vice versa. Verify every Mermaid `click` handler points at a file that exists. Report any drift across the three surfaces.
 5. Verify every declared invariant (three-clue redundancy chains, act-boundary alignment, terminus reachability).
 6. For every node's `Present:` field, verify the NPC has the node in their `Appears in`. Report asymmetries.
 7. **Output:** a short status report — `Graph: OK` or a list of drifts grouped by surface (per-node fields / edge list / Mermaid / NPC cross-refs) with specific node IDs and quoted evidence.
@@ -104,7 +104,10 @@ Conditions should reference a stated fact in another entry — don't invent trig
 {unified diff per affected per-node file, or full content for new files}
 
 ### Changes to the index (files.story_nodes)
-{unified diff covering GRAPH EDGE LIST hunk, Mermaid hunk, act-grouped list hunk, version bump}
+{unified diff covering GRAPH EDGE LIST hunk, act-grouped list hunk, version bump}
+
+### Changes to the Mermaid graph ({files.story_nodes_dir}/graph.md)
+{unified diff covering node declarations inside subgraphs, edges, click handlers}
 
 ### Changes to NPC entries (files.npcs_dir — Appears in updates)
 {unified diff per affected NPC file}
@@ -126,7 +129,7 @@ Wait for explicit user approval before calling Write / Edit.
 
 ## Mermaid graph format (directory layout)
 
-The visual surface lives inside a `## Story Graph` section of the index file (`files.story_nodes`) as a fenced block with language `mermaid`. The structure has three contracts:
+The visual surface lives in its own file alongside the index — by convention `graph.md` in `files.story_nodes_dir` (i.e. `{files.story_nodes_dir}/graph.md`) — as a fenced block with language `mermaid`. The structure has three contracts:
 
 - **One `subgraph` per act**, with a descriptive label. Example: `subgraph ACT2["Act II — Dust and Smoke"]`. Every node declaration goes inside the subgraph for its act. Moving a node between acts means moving its declaration between subgraphs.
 - **Node declarations** use the form `N{N}["N{N} — {Short Title}"]`. Star markers may be compressed to a single `★` in the visible label (the per-node file's H1 carries the full marker text). The N-number prefix is mandatory.
