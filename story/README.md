@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.7.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.8.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -22,9 +22,11 @@ Emberlight runs on a privately-leased patch of dusty bush in the Murray's catchm
 
 Running parallel to the river is a chain of **billabongs** — slow-water anabranches that fill in flood and dry to cracked clay in summer. The biggest of them is **the Beckoning Deep's** remaining body; the smaller ones are her withdrawing fingers. The billabongs are also home to a working population of lesser spirits — frogs, water-skinks, dragonflies, magpie-geese, the cool dusk-air. They are *not* the Beckoning Deep herself, who is too vast and too quiet to address directly. They are who you talk to *about* her.
 
-The **Old River Red Gum** — the Bunyip-echo — stands far from the playa, far from the billabongs, at a small permanent waterhole the festival doesn't really use. Nobody passes it casually; the pack is brought there at N8. Like Old Smoke and the Beckoning Deep, the echo is a great spirit and a background presence — alien, slow, hard to read. Their wants are guessable in detail only by old Theurges (Nanna Static — and she falls at N6, severing that read).
+The **Old River Red Gum** — the Bunyip-echo — stands far from the dry, far from the billabongs, at a small permanent waterhole the festival doesn't really use. Nobody passes it casually; the pack is brought there at N8. Like Old Smoke and the Beckoning Deep, the echo is a great spirit and a background presence — alien, slow, hard to read. Their wants are guessable in detail only by old Theurges (Nanna Static — and she falls at N6, severing that read).
 
-The **central effigy** — *the Lyrebird* (mimicry-as-cover-for-the-deeper-thing) — stands on a low rise in the middle of the playa, visible from every camp. The **Temple** is set further out, near the billabongs, on the path between the playa and the water — a quiet structure where attendees meditate, contemplate, leave notes, and on the final night watch all of it burn together. The Wardens' camp and Sprocket's logistics tent run along the gate road; **Sunny's camp** is south of the playa, away from the family-friendly stages; **Brandon's "Endron Experiential Activations"** tent is on the main concourse, hard to miss.
+The festival's central gathering ground is called **the dry** — an old riverbed where the meander cut off generations ago and the billabongs slipped away from it. Dust rises off it on still afternoons. Every camp opens onto it.
+
+The **central effigy** — *the Lyrebird* (mimicry-as-cover-for-the-deeper-thing) — stands on a low rise in the middle of the dry, visible from every camp. The **Temple** is set further out, near the billabongs, on the path between the dry and the water — a quiet structure where attendees meditate, contemplate, leave notes, and on the final night watch all of it burn together. The Wardens' camp and Sprocket's logistics tent run along the gate road; **Sunny's camp** is south of the dry, away from the family-friendly stages; **Brandon's "Endron Experiential Activations"** tent is on the main concourse, hard to miss.
 
 **Dust and trucks.** Vehicles drag a pall every time they move. The Rangers run water trucks twice a day to keep it down — a quiet ongoing tableau, and a thematic mirror: the festival is asking the Beckoning Deep to do for free what the trucks are doing visibly.
 
@@ -74,8 +76,8 @@ Compounding the original silence, the Wardens have layered three escalating comp
 
 Days are clock segments, not scene quotas. Play the beats; time-skip the rest.
 
-- **Day 1 — Gates / Arrival** *(Session 1)* — N1 arrival; brief intro to Wardens' camp; settle in; tone.
-- **Day 2 — The Opening Moot** *(Session 1)* — N2 full briefing with task-list; atmosphere/explore montage; N3 opening moot at Werewolfing Hour; N4 jaggling's move; N5 camp rumours; N6 a Warden falls (late-night cliffhanger).
+- **Day 1 — Gates and the Opening Moot** *(Session 1)* — N1 mid-afternoon arrival; N2 briefing at the Wardens' camp late afternoon; N3 the opening moot at Werewolfing Hour. The day closes late-night after N3, the pups carrying weight back to camp.
+- **Day 2 — The Crack and the Cliffhanger** *(Session 1)* — daylight work on the task-list (T1 mediation, T3/T4 patrols, T2 prep); N5 camp rumours surface; N4 the jaggling's move at Werewolfing Hour; N6 a Warden falls (late-night cliffhanger).
 - **Day 3 — The Long Middle** *(Session 2)* — investigation, the camp, the waterhole, the midpoint reveal. Densest day.
 - **Day 4 — The Effigy Burn** *(Session 3)* — climax begins; Werewolfing Hour into night.
 - **Day 5 — The Temple Burn** *(Session 3)* — the moot's judgment, resolution, decompression.
@@ -191,7 +193,7 @@ The visual node-and-edge map lives in its own file: **[graph.md](graph.md)**. It
 
 - [N7 — The Jaggling's Grievance](n07-the-jagglings-grievance.md) — *Investigation.* The Wait's claim proves *legitimate*; behind the procedural crack lies the older, suppressed grievance.
 - [N8 — The Old River Red Gum  ★KEY REVELATION★](n08-the-old-river-red-gum.md) — *Revelation.* The founding wound: the moot sits on Country whose original Garou custodians, the Bunyip, were destroyed by other Garou.
-- [N9 — Inside the Camp](n09-inside-the-camp.md) — *Investigation.* Players infiltrate the BSD camp — genuinely the best camp on the playa.
+- [N9 — Inside the Camp](n09-inside-the-camp.md) — *Investigation.* Players infiltrate the BSD camp — genuinely the best camp on the dry.
 - [N10 — The Camp's Engine](n10-the-camps-engine.md) — *Discovery.* The hidden mechanism — spiral pit, hypnotic beat, feral-pest Banes; trail links to a Pentex extraction front.
 - [N11 — A Warden's Secret](n11-a-wardens-secret.md) — *Scene.* A sept elder has known the founding wound for years and chose managed silence.
 - [N12 — Midpoint: Job vs. Right Thing  ★KEY REVERSAL★](n12-midpoint-job-vs-right-thing.md) — *Revelation.* The pact is unjust at root, AND the BSDs are exploiting that fracture.

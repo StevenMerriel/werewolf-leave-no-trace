@@ -2,7 +2,7 @@
 
 *(Camp Drop Bear, T1)*
 
-*(renamed from "Possum" to avoid collision with the pre-gen PC of the same playa name)*
+*(renamed from "Possum" to avoid collision with the pre-gen PC of the same burn name)*
 
 - **Faction/nature:** human burner; Drop Bear quartermaster.
 - **Role:** actually quiet and sensible — the one who can speak normally when Tooth can't.

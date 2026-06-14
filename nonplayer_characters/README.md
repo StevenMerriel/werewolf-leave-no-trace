@@ -1,11 +1,11 @@
 # LEAVE NO TRACE — NPC & Spirit Index
 
-*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.6.*
+*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.7.*
 
 **Core question (LOCKED):** *When peace depends on a silence, do you keep the peace or break the silence?*
 **Player framing:** the PCs are new Garou pups who have *volunteered* to help the Wardens run the festival — not Wardens themselves. This keeps them outsiders to the moot's history, which is why they (not the Wardens) can break its silence.
 
-Per-entry files live in this directory. Each follows the NPC entry shape declared in [../CLAUDE.md](../CLAUDE.md): *Playa name / true name* · Faction & nature · Role · **Wants** · **Hiding** · (optional Stat notes) · **Identifying** · (optional Voice) · Appears in · Status · (optional Structural use). Entries tagged ★structural★ carry specific plot work beyond texture — they have a `Structural use` bullet explaining what the GM should plan around them.
+Per-entry files live in this directory. Each follows the NPC entry shape declared in [../CLAUDE.md](../CLAUDE.md): *Burn name / true name* · Faction & nature · Role · **Wants** · **Hiding** · (optional Stat notes) · **Identifying** · (optional Voice) · Appears in · Status · (optional Structural use). Entries tagged ★structural★ carry specific plot work beyond texture — they have a `Structural use` bullet explaining what the GM should plan around them.
 
 ---
 

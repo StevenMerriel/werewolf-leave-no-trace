@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Pre-Generated Player Characters
 
-*Werewolf: The Apocalypse 5th Edition. 3-session scenario. v0.2.*
+*Werewolf: The Apocalypse 5th Edition. 3-session scenario. v0.3.*
 
 **Premise (player-facing):** You are new Garou — recently Changed pups, fresh from your Rite of Passage — who have **volunteered to help the Wardens** run the moot at *Emberlight*, a regional burn in the Australian bush. The Wardens are stretched thin and grateful for hands. You are festival people first, werewolves second; you fit at a burn.
 
@@ -14,11 +14,11 @@
 
 **Cultural-care reminders:** No PC appropriates Aboriginal culture; no PC is coded as Indigenous; no PC's arc is to "save" the wronged. The Garou reckoning at Emberlight is something the colonising tribes face — your characters are *new* enough to ask the questions the Wardens stopped asking.
 
-Per-PC entries live in this directory. Each follows the PC entry shape declared in [../CLAUDE.md](../CLAUDE.md). The table below is the navigation index — click any playa name for the full character sheet.
+Per-PC entries live in this directory. Each follows the PC entry shape declared in [../CLAUDE.md](../CLAUDE.md). The table below is the navigation index — click any burn name for the full character sheet.
 
 **Party shape at a glance:**
 
-| # | Playa | Real name | Tribe | Auspice | Vibe |
+| # | Burn | Real name | Tribe | Auspice | Vibe |
 |---|---|---|---|---|---|
 | 1 | **[Hertz](hertz.md)** | Khoa Phan | Glass Walker | Galliard | DJ/sound engineer, ears that hear too much |
 | 2 | **[Snags](snags.md)** | Maggie Halvorsen | Get of Fenris | Ahroun | Volunteer kitchen, soft heart, hard hands |

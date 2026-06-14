@@ -1,7 +1,7 @@
 # Sunny — true name withheld
 
 - **Faction/nature:** Garou — Black Spiral Dancer.
-- **Role:** lead of the camp everyone raves about; generous, magnetic, the best host on the playa.
+- **Role:** lead of the camp everyone raves about; generous, magnetic, the best host on the dry.
 - **Wants:** more guests; the moot to fail so corrupted catharsis can be harvested; to court the jaggling.
 - **Hiding:** everything — the camp's engine, the spiral pit, the fate of "changed" guests.
 - **Identifying:** warm gold light always seems to find them; somehow no dust on their clothes; a voice that makes you feel known on first meeting.

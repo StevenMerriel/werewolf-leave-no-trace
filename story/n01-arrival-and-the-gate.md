@@ -84,7 +84,7 @@ This is the soft timer. The PCs can briefly roleplay setting up camp — 1–2 s
 - Hugs every PC. If declined, instantly respects it; fist-bump or thumbs-up with identical enthusiasm.
 - Rings the brass bell on a leather strap for virgins (*"FIRST-TIMERS! ALL THE FIRST-TIMERS!"*); other burners nearby cheer.
 - Insists on the dust-roll for virgins with full earnest reverence — *"you have to be of the dust to know the dust, MATE."*
-- Knows things it shouldn't: a PC's playa name they hadn't said; the model of car they nearly drove instead; the name of someone they came with.
+- Knows things it shouldn't: a PC's burn name they hadn't said; the model of car they nearly drove instead; the name of someone they came with.
 
 **Lines (bright, slightly too much):**
 
@@ -126,7 +126,7 @@ Brief eye contact. Doesn't linger. Plants the Fire Clock.
 - *PC attacks Cooee.* Highly unusual — Cooee is shocked, *hurt*; Bishop intervenes. If a player goes here, something has gone wrong at the table, not in fiction.
 - *PC pushes Bishop for info.* Friendly, not forthcoming. *"I'd have to know more about you, mate."*
 - *PC ignores the dust-roll.* Cooee gently insists once, then accepts no; nearby burners tease.
-- *"What's that bass sound?"* — *"Someone's camp deep in the playa. Camp Sun-something? Everyone's talking about it."* (Plants N5.)
+- *"What's that bass sound?"* — *"Someone's camp deep in the dry. Camp Sun-something? Everyone's talking about it."* (Plants N5.)
 - *"Who is Cooee?"* — Bishop or any burner: *"He's the Greeter. Don't think too hard about it."*
 
 ## 8. Gift opportunities

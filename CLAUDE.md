@@ -52,7 +52,7 @@ This story touches real, ongoing, painful Australian history. Handle with care, 
 Every NPC entry lives in its own file under [nonplayer_characters/](nonplayer_characters/) and follows this shape. Preserve it; new entries should match.
 
 ```markdown
-# {Playa name} — {True name} {optional ★structural★ marker}
+# {Burn name} — {True name} {optional ★structural★ marker}
 
 *(optional GM meta-note in italics, e.g. "(run as a complication, not a thread)")*
 
@@ -78,7 +78,7 @@ The [nonplayer_characters/README.md](nonplayer_characters/README.md) is the huma
 Every pre-generated PC lives in its own file under [pregenerated_character_options/](pregenerated_character_options/) and follows this shape. Preserve it; new entries should match.
 
 ```markdown
-# {PLAYA} — {Real name}
+# {BURN} — {Real name}
 
 *{Tribe} · {Auspice} · {Breed} · {pronouns} · {age}*
 
@@ -105,7 +105,7 @@ Every pre-generated PC lives in its own file under [pregenerated_character_optio
 
 The bold lead-ins (`**Backstory.**`, `**Personality.**`, etc.) are inline emphasis at the start of their paragraphs — not headings. The italic subtitle line directly under the H1 is the at-a-glance metadata.
 
-The [pregenerated_character_options/README.md](pregenerated_character_options/README.md) is the human-readable index — the *Party shape at a glance* table is the navigation surface (each playa name links to the per-PC file), plus the cross-party map, designer notes, and TO DO. When you add a pre-gen, add both the file and the table row.
+The [pregenerated_character_options/README.md](pregenerated_character_options/README.md) is the human-readable index — the *Party shape at a glance* table is the navigation surface (each burn name links to the per-PC file), plus the cross-party map, designer notes, and TO DO. When you add a pre-gen, add both the file and the table row.
 
 ## TTRPG: Story Graph
 
