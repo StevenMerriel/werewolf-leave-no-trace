@@ -1,0 +1,12 @@
+# Pip Vance — visiting Pentex executive ★structural★
+
+*(they/them. On-site at Emberlight Days 3–5. The on-site target for any PC with a vigilante / hunt-the-Wyrm-executive arc — specifically supports [Spanner](../pregenerated_character_options/spanner.md).)*
+
+- **Faction/nature:** human; Pentex executive.
+- **Title:** *Global Director of Authentic Community Engagement* (corporate-speak preserved; if swapped, retain the absurdity).
+- **Role:** personally architected Endron's data-harvest playbook across multiple festivals; owns equity in the broader Pentex water-rights operation; visits Emberlight on Day 3 for site evaluation.
+- **Wants:** efficient data acquisition; the water-rights deal closed; recognition at corporate.
+- **Hiding:** a genuine sociopath beneath the patter. Knows exactly what the operation does. *Likes it.*
+- **Identifying:** an unmarked black RV in the Endron VIP enclosure; two professional-grade security (not goons — ex-corporate-protection types); fluent in burn culture in a way that is deeply uncomfortable (uses a burn name ironically, donates publicly to environmental causes, vegan, cyclist, "ethical capitalist"); calls [Brandon](brandon.md) by his first name in a way that makes Brandon nervous.
+- **Appears in:** the Endron VIP enclosure (Day 3 onward); the centre of the dry (Day 4); the Effigy Burn crowd (Day 4 night); various "ambassador" events across Days 3–5. **Status:** alive (default; subject to player action).
+- **Structural use:** Pip is the on-site target for any PC with a vigilante / kill-the-Wyrm-executive arc — specifically supports **[Spanner](../pregenerated_character_options/spanner.md)**'s "case Endron" backstory. See the **THE ENDRON SUBPLOT** section in [`../story/README.md`](../story/README.md) for the five player options (murder / expose / sabotage / court action / public confrontation), consequences, and GM craft notes. Pip and **[Sunny](sunny.md)** know about each other and tolerate each other — their networks could intersect mid-scenario if players make the connection. *Pip arrives Day 3, after the pups have begun to grasp the festival; their on-site presence is felt before they're confronted.* **Craft note:** plant Pip being terrible *before* any climactic action — schedule scenes where the players witness them dressing down Brandon, turning charm on [Mango](mango.md) (creepy when you know what they are), or having a mask-slip moment. By the time anyone goes for them, the table is rooting for it.

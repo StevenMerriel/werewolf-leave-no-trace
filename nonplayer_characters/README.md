@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — NPC & Spirit Index
 
-*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.8.*
+*Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.9.*
 
 **Core question (LOCKED):** *When peace depends on a silence, do you keep the peace or break the silence?*
 **Player framing:** the PCs are new Garou pups who have *volunteered* to help the Wardens run the festival — not Wardens themselves. This keeps them outsiders to the moot's history, which is why they (not the Wardens) can break its silence.
@@ -57,6 +57,7 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 ## Antagonists
 
 - **[Sunny — true name withheld](sunny.md)** — Black Spiral Dancer; lead of the camp everyone raves about. Magnetic; courts the jaggling. *Alive.*
+- **[Pip Vance — visiting Pentex executive ★structural★](pip-vance.md)** *(they/them)* — *Global Director of Authentic Community Engagement*; arrives Day 3 for site evaluation. Architect of Endron's data-harvest playbook; sociopath beneath the charm. **The on-site target for [Spanner](../pregenerated_character_options/spanner.md)'s "case Endron" arc.** See the Endron Subplot in [`../story/README.md`](../story/README.md). *Alive (default; subject to player action).*
 
 ## Spirits
 
@@ -79,10 +80,12 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 - **[Strut — a dance-spirit](strut.md)** — loves long sets and deep grooves. *Drift risk: overstays.*
 - **[Mirth — a small joy-spirit](mirth.md)** — rides for belly-laughs, then leaves. *Drift risk: rides more than one host per hour.*
 - **[Skink — a basking-spirit](skink.md)** — brief noon rides for sun-on-skin. *Drift risk: heatstroke. Bishop has flagged.*
+- **[Yarn — a conversation-and-wandering-spirit](yarn.md)** — extends a moment; ten-minute chats become two hours. *Drift risk: overstays badly. Wardens have normalised this.*
 
 ### Unsanctioned
 
 - **[The Crawl — a fox-Bane drift-rider ★structural★](the-crawl.md)** — small predator-spirit built from a Bane-touched fox; introduced, invasive. Gateway between drift and BSD infection. Mirrors the "who has standing" question.
+- **[The Gap — a corrupted liminality-spirit ★structural★](the-gap.md)** — once a small Wyld threshold-spirit, cultivated by Sunny's camp via festival dissociative use; now the vector by which the BSDs hijack hosts. *Major clue toward the camp's operation at N9/N10.* **Table-care:** flag dissociative content on the Session 0 lines/veils list.
 
 ### Wandering Australian spirits
 
@@ -91,6 +94,18 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 - **[Will-o'-the-Bush — a Min Min light](will-o-the-bush.md)** — Wyld light-spirit at the T4 edge; T4's signature deception.
 - **[Tumbler — a willy-willy](tumbler.md)** — Wyld dust-devil; bribeable with paper/feathers; possibly decisive at the Effigy Burn.
 - **[Bunker — a wombat-spirit ★structural★](bunker.md)** — old earth-spirit; knows what is buried. Has watched the drownings, remembers the Bunyip from before they fell. A spirit-side parallel to Old Pat. *Enduring.*
+- **[Big Red — a red-dust and kangaroo-spirit](big-red.md)** — Wyld ancestor-class animal-spirit of the inland; regional-totem in scale. Rewards respect, kicks disrespect. Excellent Ahroun foil. *Ancient.*
+- **[The Black Cloud — collective fly-spirits](black-cloud.md)** — swarm intelligence; saluted away by the Australian Salute; *properly corked hats* are meaningful protection.
+- **[Bitey — the spirit of Australian venom-and-fear](bitey.md)** — young Weaver-Wyrm hybrid born of belief in the deadly-Australia mythology. **Acknowledging it feeds it.** Active moral choice for every "deadly-snakes-mate" joke.
+
+### Spider spirits (Weaver-aligned)
+
+Australian spider-spirits are Weaver-aligned by default — the Weaver is the Pattern Spider in canon. They spread across the Weaver's modern spectrum: some still serve the old healthy pattern, some have drifted toward the Weaver's corrupted modern aspect. The cultural ritual of *checking shoes, gloves, and toilet seats before use* is their tribute; PCs who learn to do it instinctively earn standing with the spider-spirit faction.
+
+- **[Door — a trapdoor spider-spirit](door.md)** — Weaver, old pattern; patient, ambush-minded. Information broker if approached with patience.
+- **[Long Legs — a huntsman-spirit](long-legs.md)** — Weaver, old pattern; fast, restless. Information broker, friendlier to Garou than the others. Trades gossip for small favours. Good Ragabash ally.
+- **[Funnel — a funnel-web spider-spirit](funnel.md)** — Weaver-Wyrm hybrid; aggressive, venom-bearing, drawn to hidden plumbing. Potential nesting spirit behind Sprocket's generator problem. Genuinely dangerous.
+- **[The Toilet Eight — a redback-spirit](toilet-eight.md)** — Weaver, old pattern with a comic edge. Found at outdoor dunnies; *check the seat before you sit* is its tribute. Comic-menace; rewards PCs who teach others the check.
 
 ---
 
@@ -102,6 +117,9 @@ Per-entry files live in this directory. Each follows the NPC entry shape declare
 - [ ] Decide Mango's auspice and the exact trigger pushing her toward the Change.
 - [ ] Decide whether the Asking Partner appears in S1 or only later.
 - [ ] Decide where exactly Bunker's burrow entrance sits relative to the cairn at T4.
-- [ ] Consider whether to add 1–2 more sanctioned joy-spirits to the T3 roster (current: Cooee, Strut, Mirth, Skink).
-- [ ] Brainstorm spider-themed Weaver spirits (deferred thread from prior session).
+- [x] ~~Consider whether to add 1–2 more sanctioned joy-spirits to the T3 roster (current: Cooee, Strut, Mirth, Skink).~~ — added [Yarn](yarn.md) (v0.9).
+- [x] ~~Brainstorm spider-themed Weaver spirits (deferred thread from prior session).~~ — added [Door](door.md), [Long Legs](long-legs.md), [Funnel](funnel.md), [The Toilet Eight](toilet-eight.md) (v0.9).
 - [ ] Wire the rain-brokering mechanic into N13 (Fire Clock turns) and N16 (Effigy Burn).
+- [ ] Decide whether Funnel as Sprocket's-generator-problem-with-teeth is the right escalation, or whether to keep Funnel separate and pick a different nesting spirit for the grid.
+- [ ] Confirm Camp Yobbo's footprint on the dry (currently implied only via [The Toilet Eight](toilet-eight.md)).
+- [ ] Pip Vance: confirm pronoun (currently they/them) and lock the *true name* that sits behind "Pip" (working: Pip is the burn name).

@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.9.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.10.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -39,7 +39,7 @@ The **central effigy** — *the Lyrebird* (mimicry-as-cover-for-the-deeper-thing
 This story touches real, ongoing, painful Australian history. Handle with care, not for shock.
 
 - Open Session 0 (ideally every session) with a genuine **Acknowledgement of Country** for the land the group is actually playing on.
-- Agree **lines** (never on screen) and **veils** (off screen) — frontier violence is a strong veil/line candidate.
+- Agree **lines** (never on screen) and **veils** (off screen) — frontier violence is a strong veil/line candidate; **dissociative drug content** (see [The Gap](../nonplayer_characters/the-gap.md)) is another worth flagging explicitly.
 - Adopt a no-questions-asked pause tool (X-card or Script Change), usable by anyone anytime.
 - Name the three traps aloud so the whole table watches for them: **saviourism, noble-savage, erasure.**
 - **Scope:** the moral reckoning is the *Garou's* — the colonising tribes facing an inherited wrong. The story is not about Aboriginal people and does not depict or speak for them; engagement is with history, land, spirits, and canon.
@@ -66,7 +66,7 @@ Compounding the original silence, the Wardens have layered three escalating comp
 
 **The Effigy Burn as accounting.** Each year the Wardens have used the cleansing burn to discharge the year's accumulated harm — including the drift, the cover-up, and the spiritual evidence of their compromises. The cleansing is real but it has also been the silence-maker; each year's hidden harm vanishes into smoke. This is the system the players will, by Act III, hold in their hands.
 
-**Aggravators this year:** Pentex/Endron extraction continuing; the festival imprint accumulating; the BSDs have found the seam and are exploiting it.
+**Aggravators this year:** Pentex/Endron extraction continuing (escalated by [Pip Vance](../nonplayer_characters/pip-vance.md)'s on-site Day-3 arrival — the architect inspecting the operation); the festival imprint accumulating; the BSDs have found the seam and are exploiting it.
 
 **Reframe note:** the cycle-imbalance theme is about the *Wardens'* partiality (always choosing the pleasant half), NOT a lost age of Indigenous harmony.
 
@@ -158,12 +158,56 @@ The Gauntlet is thin around the old waterhole and the Old River Red Gum. The pac
 
 ---
 
+## THE ENDRON SUBPLOT
+
+*A parallel B-thread for players interested in pursuing the Pentex extraction operation. Optional but structurally supported.*
+
+This thread is **specifically wired** to [Spanner](../pregenerated_character_options/spanner.md)'s "case Endron" backstory. The party does not need to engage it — but if Spanner is in play, the thread is structurally present and a clean target ([Pip Vance](../nonplayer_characters/pip-vance.md)) arrives Day 3 to be engaged with. The thread runs **parallel** to the main "break the silence" arc rather than competing with it; Endron is one cause of the Beckoning Deep's dwindling, so resolving Endron is part of (but not all of) the larger reckoning.
+
+### The cover
+
+[Endron](../nonplayer_characters/brandon.md) Experiential Activations presents as a beneficent on-site service: free water (Pentex-bottled), genuine pill testing, a chill-out zone, snacks, "wellness check" booths, friendly facilitators. They operate on a strict barter model (no money exchanged) — appearing to honour burn decommodification while harvesting information. **The pill testing is real harm reduction**; this is one reason they get away with the rest.
+
+### The operation
+
+Behind the cover, Endron is harvesting attendee data (behavioural patterns, health profiles, contact information, qualitative interviews disguised as friendly chats), identifying "high-value attendees" for follow-up, and — crucially — running **the on-site arm of the Pentex water-rights operation that is draining the Beckoning Deep.** The Endron tent is the visible face of the extraction.
+
+### The figures
+
+- **[Brandon](../nonplayer_characters/brandon.md)** — regional manager, comic-sinister, oblivious to the full picture. Visibly nervous around Pip on Days 3–5.
+- **[Maddie](../nonplayer_characters/maddie.md)** — perky underling, KPI-focused, on-script.
+- **[Tank](../nonplayer_characters/tank.md)** — security, Pentex muscle in cargo shorts.
+- **[Pip Vance](../nonplayer_characters/pip-vance.md) ★structural★** — visiting executive, on-site Days 3–5, the architect.
+
+### Player options for engaging Endron
+
+1. **Murder Pip Vance directly.** Veil-break risk (witnesses); legal fallout; Pentex retaliation; BSDs notice and dig; the Wardens are furious (police attention on the moot). But: the local extraction loses its champion; the Beckoning Deep gets a temporary reprieve; the vigilante PC has done what they came to do, at cost.
+2. **Expose the operation.** Infiltrate the VIP enclosure, gather evidence, leak to journalists, attendees, or a friendly Glass Walker contact. Slower payoff, larger consequences for Endron, less personal satisfaction. Veil-safe.
+3. **Sabotage the data harvest.** Destroy the servers, dump the iPads in the billabong, ruin the operation without confrontation. Tactical win; Pip moves to the next site.
+4. **Court action via the Wardens.** Hand Sprocket the evidence; the sept pursues water-rights legal action. Long-term win; no immediate satisfaction.
+5. **Confront publicly.** Force Pip into a public moment of accountability at the Effigy Burn. Risky; Pip is articulate.
+
+### Connection to the main scenario
+
+- The Endron extraction is one cause of the Beckoning Deep's dwindling (see Backstory Spine).
+- The BSDs ([Sunny](../nonplayer_characters/sunny.md)'s camp) and Endron are the same Wyrm-tendril, different tactics. Pip and Sunny know about each other and tolerate each other; their networks could intersect mid-scenario if players make the connection.
+- The Wardens' **"slip"** (Backstory Spine, point 1) includes their failure to lobby effectively against this extraction. Surfacing this with Mardi creates an additional layer of the Warden secret to reckon with.
+
+### GM craft notes
+
+- **Plant Pip being terrible *before* any climactic action.** Schedule scenes where the player(s) witness Pip dressing down Brandon, turning charm on [Mango](../nonplayer_characters/mango.md) (creepy when you know what they are), or having a mask-slip moment. By the time anyone goes for them, the table is rooting for it.
+- The vigilante PC's arc should run *parallel* to the main "break the silence" arc, not compete with it.
+- **The murder option should *cost* (real consequences in fiction) but not be *punished* (no GM moralising).** The Garou kills the Wyrm-servant. That is the genre. Make consequences real and present — not retributive.
+- If multiple players have different feelings about the murder option, that intra-party tension is *good*. Let it play.
+
+---
+
 ## FESTIVAL SHINE MOMENTS
 
 Non-task beats to drop in when a player needs the spotlight.
 
 - **Feral-pest Bane skirmishes** — cane toad and feral-cat Banes spilling from Sunny's camp, especially at Werewolfing Hour. Quick combat. Ahroun bread-and-butter.
-- **Endron infiltration** — Brandon's "brand activation" is doing something water-related (the extraction draining the Beckoning Deep). Sneaky/social sub-quest.
+- **Endron infiltration** — Brandon's "brand activation" is doing something water-related (the extraction draining the Beckoning Deep). Sneaky/social sub-quest. *See the **Endron Subplot** section above for the fuller treatment — including [Pip Vance](../nonplayer_characters/pip-vance.md), the five player options, and consequences.*
 - **Sprocket's generator problem** — a Weaver spirit has nested in the power grid and is getting territorial. Glass Walker tech-shine.
 - **Galliard moments** — story-circles; a song requested at a camp fire; a tale that buys standing with veteran burners.
 - **Bishop's callouts** — fire risk patrols; a heatstroke case; a snake under a tent. Survival skills, and builds the Bishop relationship.
@@ -229,5 +273,7 @@ N1→N2→N3 · N3→N4 · N3→N5 · N3⇢N8 (faint) · N4→N6 · N5→N6 · N
 - [ ] Slot Mango's beats across N5 / N9 / N16.
 - [ ] Decide whether to feature the Asking Partner in S1 or only later.
 - [ ] Wire the rain-brokering mechanic into N13 (Fire Clock turns) and N16 (Effigy Burn) — offer, broker, cost, who Old Smoke holds it against.
-- [ ] Brainstorm spider-themed Weaver spirits (deferred thread).
+- [x] ~~Brainstorm spider-themed Weaver spirits (deferred thread).~~ — added at v0.10; see NPC index `### Spider spirits`.
 - [ ] Build out N4–N19 with the thirteen-section template as table-prep approaches.
+- [ ] Wire The Gap explicitly into N9's beats (where exactly does the spirit-side reveal land) and N10 (the engine reveal — Gap-as-vector vs the soul-skim mechanism).
+- [ ] Decide which Endron-action scene lands when in the schedule if the table goes that route (default: B-thread scenes scattered Days 3–5; murder/expose climax on Day 4 night, alongside or just after the Effigy Burn).
