@@ -12,10 +12,30 @@
 
 **Starting kit.**
 
-- **Rage 1** · **Willpower 7** · **Harmony 7**
-- Signature Skills: *Larceny 3* (locks, sabotage, disabling machinery), *Animal Ken 3* (rescue work, real bond with animals), *Stealth 2*
-- **Signature Gift:** *Open Seal* (Ragabash crossover — ST may flavour as a Hart Warden variant) — any lock opens for her: cages, padlocks, deadbolts, control panels. The literal manifestation of her work.
-- **Possession:** a worn leather roll of picks, bump keys, and bolt cutters; a thumbed copy of *The Monkey Wrench Gang*; a burner phone (she's paranoid about being tracked); a knife she's used on more zip-ties than throats; a hoodie that *is* wolf fur, kept since her First Change. A bramble-and-bone token her elder gave her — minor talen, one charge, muddles a tracking spirit.
+- **Rage 1** · **Willpower 7** · **Harmony 7** · Rank: **Cliath**
+
+**Attributes** *(W5; Physical / Social / Mental)*
+
+- *Physical:* **Strength** 2 · **Dexterity** 3 · **Stamina** 2
+- *Social:* **Charisma** 1 · **Manipulation** 2 · **Composure** 3
+- *Mental:* **Intelligence** 2 · **Wits** 3 · **Resolve** 4
+
+**Skills**
+
+- *Physical:* Firearms 3 · Larceny 4 · Stealth 3
+- *Social:* Animal Ken 3
+- *Mental:* Academics 1 · Awareness 1 · Medicine 2 · Politics 2 · Science 2 · Technology 1
+
+*Read: stern, focused, sharp at thievery and sabotage; armed and trained; investigates by patience and rigour, not charm. Strong Resolve + Composure carries her through interrogation and ritual pressure both.*
+
+**Gifts**
+
+- ★ **Open Seal** *(Signature; Ragabash crossover — ST flavours as Hart Warden variant)* — any lock opens for her: cages, padlocks, deadbolts, control panels. The literal manifestation of her work.
+- **Roo Leap** *(renamed from Hare's Leap)* — a long bounding leap; closes distance silently or clears obstacles. Sneak-tool, escape-tool.
+- **Gremlins** *(Glass Walker crossover)* — nests in technology and sabotages it. For the saboteur, exactly her work — pays off at Endron servers, the festival grid, any Pentex tech.
+- **Crows Laughter** — mocking-laughter disruption gift; deflates a charged moment, breaks an opponent's confidence or focus.
+
+**Possession:** a worn leather roll of picks, bump keys, and bolt cutters; a thumbed copy of *The Monkey Wrench Gang*; a burner phone (she's paranoid about being tracked); a knife she's used on more zip-ties than throats; a firearm she carries with quiet competence; a hoodie that *is* wolf fur, kept since her First Change. A bramble-and-bone token her elder gave her — minor talen, one charge, muddles a tracking spirit.
 
 **Hooks.**
 

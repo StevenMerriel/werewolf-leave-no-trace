@@ -12,10 +12,30 @@
 
 **Starting kit.**
 
-- **Rage 1** · **Willpower 7** · **Harmony 7**
-- Signature Skills: *Streetwise 3*, *Insight 3*, *Larceny 2*
-- **Signature Gift:** *Blur of the Milky Eye* (Ragabash) — unseen when still; perfect for casing the BSD camp, sitting unnoticed in cooldowns, and overhearing what the room thinks it's saying privately
-- **Possession:** a kombi held together by hope and zip-ties; an extensive sticker collection from every festival they've gifted at; a knife they're sentimental about
+- **Rage 1** · **Willpower 7** · **Harmony 7** · Rank: **Cliath**
+
+**Attributes** *(W5; Physical / Social / Mental)*
+
+- *Physical:* **Strength** 1 · **Dexterity** 3 · **Stamina** 2
+- *Social:* **Charisma** 3 · **Manipulation** 3 · **Composure** 2
+- *Mental:* **Intelligence** 2 · **Wits** 4 · **Resolve** 2
+
+**Skills**
+
+- *Physical:* Crafts 1 · Firearms 1 · Larceny 2 · Stealth 2
+- *Social:* Animal Ken 1 · Etiquette 1 · Insight 3 · Intimidation 1 · Leadership 1 · Performance 2 · Persuasion 2 · Streetwise 2 · Subterfuge 2
+- *Mental:* Awareness 2 · Investigation 2 · Medicine 1 · Occult 1 · Politics 1 · Technology 1
+
+*Read: socially fluent Ragabash. High Charisma + Manipulation + Wits + Insight makes them the **party's social engine** — backs up Hertz's Galliard charm with a Ragabash's read-the-room precision. Broad-but-shallow skill spread reflects the gift-economy lifer who's been everywhere and knows everyone.*
+
+**Gifts**
+
+- ★ **Blur of the Milky Eye** *(Signature; Ragabash)* — unseen when still; perfect for casing the BSD camp, sitting unnoticed in cooldowns, and overhearing what the room thinks it's saying privately.
+- **Cat Feet** — silent footfall; nests with Blur for night-time infiltration of the BSD camp and the Endron VIP enclosure.
+- **Spidersong** *(Glass Walker / Weaver-flavoured crossover)* — pluck information from a network — electronic, social, or gossip-shaped. Bone Gnawer Streetwise + Spidersong is a strong intel-broker combo at the festival.
+- **Blissful Ignorance** *(Ragabash)* — slips notice and is forgotten by those who saw them; partners with Blur for *get-out-clean*.
+
+**Possession:** a kombi held together by hope and zip-ties; an extensive sticker collection from every festival they've gifted at; a knife they're sentimental about
 
 **Hooks.**
 
