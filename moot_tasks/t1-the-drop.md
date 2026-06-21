@@ -151,7 +151,11 @@ The repair is not a single roll. It's a thread the pup can come back to during c
 
 Lift earns the truth-naming lever for the joint sit-down. If the pup confronts Frangelico privately, he will *deny then cave* with one good pressing line. Public confrontation at the sit-down works too but costs him more face.
 
-**Theurge shine — Floss, the soft hint.** When Eggshell touches a soft thing — a cushion, her own kaftan, the meringue spire — *the air softens.* Sweet smells stronger. Kombucha sweeter. The kitchen smells warmer than the outside dust. A Theurge using **Sense Wyrm**, **Spirit Sight**, or **Pulse of the Invisible** catches *something fluffy hovering near Eggshell — not Wyrm-touched, just of the camp.* No name, no agenda, no clear shape. A pink-mist tower with a vague face.
+**Floss perception — multiple paths.** Theurge gives the most direct read, but the playing party can include no Theurge and Floss still lands. Three paths:
+
+- **Theurge shine.** When Eggshell touches a soft thing — a cushion, her own kaftan, the meringue spire — *the air softens.* Sweet smells stronger. Kombucha sweeter. The kitchen smells warmer than the outside dust. A Theurge using **Sense Wyrm**, **Spirit Sight**, or **Pulse of the Invisible** catches *something fluffy hovering near Eggshell — not Wyrm-touched, just of the camp.* No name, no agenda, no clear shape. A pink-mist tower with a vague face.
+- **Possum's Blur of the Milky Eye (Ragabash) — primary shine for this party.** Possum sits unnoticed near Eggshell for a few minutes (with Blur active she's furniture). The kitchen-humidity and air-softening *patterns* land at human-scale: she catches Floss's hum (a low, just-audible tonal hum) when Eggshell's grief is acknowledged; she watches the air bend toward Frangelico when he speaks of the throne (Floss reacting). **She gets the spirit-presence without needing to name it.** She can tell the rest of the party: *"mate, there's something here, sitting next to her, listening."* That installs the spirit-side at table-level.
+- **Ahroun's Heightened Senses.** The temperature shifts, the kitchen-humidity, the way the bench groans slightly when Eggshell sits — the Ahroun reads them as ambient presence. *Felt*, not named. Can be told to the room as *"the air here is doing something."*
 
 **Two things to surface:**
 
@@ -192,7 +196,14 @@ Pups engaging the cosmology on its own terms — using lingo, accepting the bit,
 
 **Ragabash shine — lift Joey's secret.** Joey's tells: the **fresh fray on her rope coil**; her left hand kept low; her wipe of the drops-slate this morning. A sympathetic press ("you weren't standing where you wanted to be, were you?" / "you got there first, didn't you?") gets her to crack — *quietly, out of Tooth's earshot.* If the pup uses Open Seal on her rope coil's hidden pocket, they find a small bit of broken meringue spire she retrieved from the dirt and hasn't told Tooth about. **Lifting Joey's secret confirms the scuffle's role** and is independent of Frangelico's lever; both can land or only one.
 
-**Theurge shine — Bristle, the second soft hint.** When Tooth tells a tall tale, the back of the pups' necks prickle. Hairs lift on the arms. Spirit Sight catches *something amused and prickly in the tarp rafters* — low-slung, bristly, too many eyes for comfort. **Two soft hints (Floss + Bristle) = the pattern is now visible to the Theurge: camps have spirits.** Don't say it. Let the player.
+**Bristle perception — multiple paths.** Like Floss, Theurge gives the most direct read, but the pattern install lands at table-level through alternative paths:
+
+- **Theurge shine.** When Tooth tells a tall tale, the back of the pups' necks prickle. Hairs lift on the arms. Spirit Sight catches *something amused and prickly in the tarp rafters* — low-slung, bristly, too many eyes for comfort.
+- **Joey narrates spirit-side (anyone in the cooldown).** Engaged pups (cosmology-respecting, well-marked, sympathetic to Joey's quiet vibe) earn a quiet line from her: *"yeah, mate, there's something up there. Camp's been with us a while. Tooth calls it the canopy's bristle, but we just say it's old."* This installs Bristle's presence *out loud* for non-Theurges. **A Ragabash's Insight on Joey will surface this readily**; a Galliard's social pressing will too. Tooth, if treated cosmologically (asked in-bit *"what does the canopy remember, mate?"*) will mumble: *"the canopy bristles. Always has."* That's Bristle's name in his mouth, not yours.
+- **Possum's Blur of the Milky Eye (Ragabash).** Sitting unseen at the workbench, Possum catches the nape-prickle pattern over time — every time Tooth speaks, every time the slate gets touched. Recognises it as a presence pattern; can name *what it does* without naming *what it is*.
+- **Ahroun's Heightened Senses.** Reads the rafters as occupied — the felt presence above the tarp, the angle of attention from somewhere up there. Hairs lift on the arms for biological reasons but the Ahroun *catches* the cause.
+
+**Two soft hints (Floss + Bristle), whatever the perception path = the pattern is now visible at table-level: camps have spirits.** Don't say it. Let the players land it.
 
 **Bristle's cross-pollination line.** If a Theurge opens a spirit channel to Bristle (Sense Wyrm + a respectful gesture, or just speaking softly to the rafters):
 
@@ -228,7 +239,7 @@ If the spire repair has been completed by a crafty pup, the throne *looks like* 
 
 **Closing.** Whichever outcome locks, mark the moment. If good truce — the pups *named what happened aloud*, Frangelico cracked or was exposed, Tooth committed to an apology path, throne at least underway — then **Floss surfaces Bottlebrush in full** as the pups stand to leave:
 
-> *(Floss's voice, audible only to spirit-sighted pups; or felt as a sudden softening of the air to non-Theurges, the smell of an old bakery, sweet-then-sad.)*
+> *(Floss's voice. Spirit-sighted pups hear it cleanly, audibly. Non-Theurges feel it as a sudden softening of the air, the smell of an old bakery, sweet-then-sad — and Eggshell, half a beat behind, hears the words and repeats them aloud, dazed: "she says... she says Bottlebrush... walked a path..." Eggshell becomes the channel for non-Theurge parties. The information lands either way.)*
 >
 > *"You saw soft things, my dears. So I'll tell you what I keep. Bottlebrush walked a path. Came home wrong. The same path Sunny walks now. Mind that. Now go."*
 

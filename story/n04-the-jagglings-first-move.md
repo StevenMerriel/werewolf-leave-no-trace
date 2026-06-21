@@ -138,6 +138,8 @@ The Wait: *(formally.)* *"Acknowledged."*
 
 **Pick the procedural-aligned PC.** Philodox > Galliard > Theurge > Ragabash > Ahroun. If the party has no Philodox or Galliard, pick the player who's been most mediation-shaped at the table. **Tell the player at this point that they are now running the next ten minutes of the scene.**
 
+**Galliard mediator credit (relevant for parties without a Philodox).** A Galliard pup stepping into the mediator slot is procedurally fine — Galliard ranks second for good reason. If the Galliard PC has been *naming spirits aloud* in earlier scenes (e.g., Hertz with **Call of the Ridden** at N3's litany, where he called the sanctioned riders by name alongside Mardi), they have *prior credit* with the assembled spirits. **Add +1 weight to the proposal in B7** if this is the case. The spirits remember who has called them by name.
+
 ### B7 — ★ The pup moderates (8–10 min)
 
 The mediator pup has agency. **Give the player concrete handles.** They can:
@@ -256,6 +258,12 @@ See the T1-outcome matrix in §7. Full entries: [Floss](../nonplayer_characters/
 - **Bristle** sides with **the Wait** — cracks, fresh eyes, the trickster's gift for seeing through pact-skin. Supports the challenge.
 
 Their weight at the hearing depends on how the pups treated them in T1. *Note: their N4 positions deliberately invert their T1 emotional registers — Floss-the-softness becomes Floss-the-order-keeper here, Bristle-the-trickster becomes Bristle-the-cracksman. The inversion is the point: who they back depends on what's threatened, and what's threatened at N4 is the pact's surface order.*
+
+**Perception paths for parties without a Theurge.** Theurge spirit-sight is the textbook way to *see* Floss and Bristle as named presences in the room — but it isn't the only way. Three alternative paths land the same information:
+
+- **NPC-named-aloud.** Mardi can simply *say* what's present — *"the camp totems have come; both of them."* Cooee, if present at the moot edge, can name them brightly. Joey, if she walks the pups out at the end of T1, can let drop *"yeah, Bristle was sulking when you left"*. This installs the totem-presence at human-scale; non-Theurges hear it and know it.
+- **Possum's Blur of the Milky Eye (Ragabash):** sit unseen at the edge of the hearing. Floss's hum (the kitchen-humidity quirk, the air softening when she agrees) is felt across the room. Bristle's nape-prickle is felt the same way. **Possum gets the totem-presence without spirit-sight** — through their physical signs and the way the air bends around them.
+- **Ahroun's Heightened Senses:** the *body* of the totems. The Ahroun catches the temperature shift around Floss, the hairs-up signal of Bristle, and reads them as ambient presences without needing to name them. A pup who *describes* what they feel earns the room's nod — *"yeah, that's them, mate"* (Joey or Mardi).
 
 ### The wallaby-totem (T1-untouched fallback)
 

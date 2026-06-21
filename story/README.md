@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.10.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.11.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -275,5 +275,6 @@ N1→N2→N3 · N3→N4 · N3→N5 · N3⇢N8 (faint) · N4→N6 · N5→N6 · N
 - [ ] Wire the rain-brokering mechanic into N13 (Fire Clock turns) and N16 (Effigy Burn) — offer, broker, cost, who Old Smoke holds it against.
 - [x] ~~Brainstorm spider-themed Weaver spirits (deferred thread).~~ — added at v0.10; see NPC index `### Spider spirits`.
 - [ ] Build out N4–N19 with the thirteen-section template as table-prep approaches.
+- [ ] **Party-shape reminder:** the actual playing party is Galliard + 2 Ragabash + Ahroun (no Theurge, no Philodox). When building out N6–N19 and T2/T3/T4, design Gift opportunities and spirit-side reveals so they have non-Theurge access paths. See [`../player_characters/party-shape-notes.md`](../player_characters/party-shape-notes.md) for the audit. (N2 / N3 / N4 / T1 already broadened at v0.11.)
 - [ ] Wire The Gap explicitly into N9's beats (where exactly does the spirit-side reveal land) and N10 (the engine reveal — Gap-as-vector vs the soul-skim mechanism).
 - [ ] Decide which Endron-action scene lands when in the schedule if the table goes that route (default: B-thread scenes scattered Days 3–5; murder/expose climax on Day 4 night, alongside or just after the Effigy Burn).

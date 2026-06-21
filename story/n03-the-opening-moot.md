@@ -182,12 +182,22 @@ Dry, slightly fussy, sweet. Picks one PC to compliment specifically — your hoo
 
 ## 8. Gift opportunities
 
+**The absence beat (the founding-wound foreshadow) — multiple paths.** Theurge gives the most visceral version, but the seed is reachable through every auspice the playing party is likely to include.
+
 - **Spirit Speech / Pulse of the Invisible (Theurge):** invaluable here. Lets a PC perceive the pact-threading and the spirits in true form. The absence beat becomes *visceral* — they can see the empty space where a voice should be.
+- **Heightened Senses (Ahroun):** the *air* during the older-witnesses pause is wrong. The cicada drone goes slightly out of sync. Faint smoke-scent from no fire. The Ahroun catches the *body* of the absence — something that *should* be answering isn't, and the room registers it physically.
+- **Performance / rhythm-listening (Galliard):** the litany's cadence has a missed beat. A Galliard who is *listening for rhythm* catches the gap in the call-and-response — Mardi names, the room answers; Mardi names again, the room answers; Mardi names, and the *count is wrong*. Hertz with **Call of the Ridden** has a particularly clean read here (see Hertz shine below).
+- **Insight (Ragabash):** read Mardi's elision tells. Her voice catches on the Beckoning Deep's name; her glance shifts at "the older witnesses." A Ragabash watching *Mardi* (rather than the spirits) gets the absence beat through human-scale tells. Two-Ragabash parties get two angles on this.
+- **Passive Perception / Spirit-lore (any auspice):** any PC paying attention catches *a pause in the litany where a voice should answer, and there is no voice*. Don't gatekeep; the seed is for everyone.
+
+**Other gift opportunities:**
+
 - **Truth of Gaia / Persuasion (Philodox):** while Mardi recites, a PC using a Philodox Gift will understand the pact-structure more clearly than the surface words convey — they grasp *what the terms mean*, not just what they say.
-- **Heightened Senses (Ahroun):** the cicada drone's off-sync; the smell of the billabong wrong; the strange way distant sound carries here.
-- **Mother's Touch (Theurge):** if Nanna Static falters visibly (and she will), a PC can step in to steady her. She accepts gratefully; this earns standing with her and with Sprocket. (Useful currency in N6.)
+- **Heightened Senses (Ahroun) — secondary use:** the cicada drone's off-sync; the smell of the billabong wrong; the strange way distant sound carries here.
+- **Supporting Nanna Static during the divination — any compassionate gesture.** Mother's Touch (Theurge) is the textbook lift, but it isn't the only path. **A steadying hand on her shoulder, a Galliard's quiet hummed counter-melody under Old Smoke's voice, a Bone Gnawer's offered drink afterward, a Children of Gaia's invocation of warmth, an Ahroun stepping bodily between Nanna Static and the press of the room** — *any* gesture that reads as compassion lifts her cost by a fraction. Reward the *act*, not the *Gift*. (Useful currency in N6 — Nanna Static remembers who was kind. A party with no Mother's Touch still has every other route available.)
+- **★ Hertz — Call of the Ridden (Glass Walker / Galliard).** During the *sanctioned riders* part of the litany, a Galliard PC with this Gift can step up alongside Mardi and **name the riders by tone, one by one** — Cooee, Strut, Mirth, Skink, Yarn — taking weight off her. Spirits notice. This is a *major* standing-builder with Cooee, Sprocket, and the wider sanctioned-rider community; pays into T3 patrol where Hertz is the natural lead, and into N4 where it gives Hertz prior credit with the spirits when he becomes the mediator pup.
 - **Sense Wyrm:** does not trigger here unless the BSDs have made a move close to the moot space. Optional — could flicker briefly if you want to plant N6 harder.
-- **Falcon's Grasp / Inspiration (Galliard):** a Galliard PC who feels the gravity of the moment can roll to compose something on the spot — a brief acknowledgement-song. Other spirits notice. Major standing-builder.
+- **Falcon's Grasp / Inspiration (Galliard) — secondary use:** a Galliard PC who feels the gravity of the moment can roll to compose something on the spot — a brief acknowledgement-song. Other spirits notice. Major standing-builder.
 
 ## 9. Form & Veil considerations
 

@@ -164,7 +164,12 @@ If a PC speaks to her, she answers in three words: *"We'll talk Friday."* (She's
 
 ## 8. Gift opportunities
 
-- **Pulse of the Invisible / Spirit Speech (Theurge):** the totem-stake at the camp's centre — checking reveals a thread of bright water vanishing into the ground (the Beckoning Deep, dwindling). Skilled use lets the PC briefly *feel* the Beckoning Deep's exhaustion as a sympathetic sensation. Big foreshadow lever.
+**The totem-stake reveal (Beckoning Deep dwindling) — multiple paths:**
+
+- **Pulse of the Invisible / Spirit Speech (Theurge):** checking the totem-stake reveals a thread of bright water vanishing into the ground (the Beckoning Deep, dwindling). Skilled use lets the PC briefly *feel* the Beckoning Deep's exhaustion as a sympathetic sensation. The most direct reveal.
+- **Insight / Streetwise (Ragabash):** read **Mardi's** micro-tells around the stake — her hand hovers above it, never touches; her glance at it stops a beat short; she shifts position when she's not facing it. Pull the thread and Mardi will deflect (*"It's old"*), but the *avoidance* registers. Ragabash gets the same clue at human-scale.
+- **Performance / Awareness (Galliard):** patient attention to Nanna Static's wire-and-smoke divination. She is *working* something; a PC who sits with it earns a coded reply — *"the water is tired, mate"* — without the spirit-side gift.
+- **Passive Awareness (any auspice):** anyone who walks close to the stake notices it feels *colder than the ambient hot wind* — a few degrees, enough to flag *something*. Seed without naming.
 - **Persuasion / Truth of Gaia / any social Gift:** pressing Mardi. She resists disclosure on core secrets but yields small things — the sept used to be larger; this year has been harder than most; the rough shape of the pact. **Do not unlock the founding wound here.** A PC who plays well can get a *sense* of weight, no more.
 - **Falcon's Grasp / Inspiration (Galliard):** rallying the table when Mardi looks tired. Could land a small mechanical bonus for the volunteers' first task attempt.
 - **Master of Fire (Children of Gaia):** sensing the dryness; could ask about fire risk and get specific information if Bishop swings through.
