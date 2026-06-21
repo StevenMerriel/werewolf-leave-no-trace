@@ -1,6 +1,6 @@
 # LEAVE NO TRACE — Story Nodes
 
-*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.11.*
+*Working title. Werewolf: The Apocalypse, 3-session scenario. Living doc — v0.12.*
 
 **Setting:** *Emberlight*, a regional burn in the Australian bush, on/beside an ancient spirit moot. Keep the fictional location deliberately invented/unspecific.
 **Premise (player-facing):** The players are new Garou — enthusiastic pups who have volunteered to help **the Wardens**, a small pack that each year recruits volunteers to run the festival. They are handed a clear job (help the moot close cleanly by the Temple burn).
@@ -233,7 +233,7 @@ The visual node-and-edge map lives in its own file: **[graph.md](graph.md)**. It
 - [N3 — The Opening Moot](n03-the-opening-moot.md) — *Setpiece.* Players witness/renew the core pact, including the keystone pact with Old Smoke.
 - [N4 — The Jaggling's First Move](n04-the-jagglings-first-move.md) — *Scene.* The Wait refuses a term: the old pact bound its predecessor, not it.
 - [N5 — Rumours of the Camp](n05-rumours-of-the-camp.md) — *Scene.* Everyone raves about one theme camp; an attendee returns "changed." Mango is among its guests.
-- [N6 — Act I Turn: a Warden Falls](n06-act-i-turn-a-warden-falls.md) — *Setpiece.* A Warden is incapacitated — likely Nanna Static.
+- [N6 — Act I Turn: a Warden Falls](n06-act-i-turn-a-warden-falls.md) — *Setpiece.* Nanna Static falls — spirit-walked beyond reach. Cane-toad chorus, The Crawl debut, Sprocket cracks, Mardi's sympathy-card tin open at 4am. Session 1 cliffhanger.
 
 ## ACT II — "Dust and Smoke" (Session 2 · Day 3)
 
@@ -268,7 +268,7 @@ N1→N2→N3 · N3→N4 · N3→N5 · N3⇢N8 (faint) · N4→N6 · N5→N6 · N
 
 - [ ] Brainstorm specific contents of the year's "debris" pile per task.
 - [ ] Pick a final scenario title (still "Leave No Trace" working title).
-- [ ] Confirm Nanna Static as the Warden who falls in N6.
+- [x] ~~Confirm Nanna Static as the Warden who falls in N6.~~ — Locked at v0.12 with the N6 full-template build. See [`n06-act-i-turn-a-warden-falls.md`](n06-act-i-turn-a-warden-falls.md).
 - [ ] Detail the costs and consequences of each of the four verdict paths at N15.
 - [ ] Slot Mango's beats across N5 / N9 / N16.
 - [ ] Decide whether to feature the Asking Partner in S1 or only later.
