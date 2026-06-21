@@ -1,6 +1,8 @@
 # LEAVE NO TRACE — Pre-Generated Player Characters
 
-*Werewolf: The Apocalypse 5th Edition. 3-session scenario. v0.3.*
+*Werewolf: The Apocalypse 5th Edition. 3-session scenario. v0.4.*
+
+*The files in this directory are **reference templates**. Once a player picks a pre-gen at Session 0, the live working copy lives in [`../player_characters/`](../player_characters/) and diverges as the campaign progresses. Pre-gens here stay canonical and unchanged — write campaign-time updates against the live PCs.*
 
 **Premise (player-facing):** You are new Garou — recently Changed pups, fresh from your Rite of Passage — who have **volunteered to help the Wardens** run the moot at *Emberlight*, a regional burn in the Australian bush. The Wardens are stretched thin and grateful for hands. You are festival people first, werewolves second; you fit at a burn.
 

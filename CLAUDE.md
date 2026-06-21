@@ -10,6 +10,9 @@ files:
   pre_gens_dir: pregenerated_character_options/
   moot_tasks: moot_tasks/README.md
   moot_tasks_dir: moot_tasks/
+  player_characters: player_characters/README.md
+  player_characters_dir: player_characters/
+  campaign_notes_dir: campaign_notes/
   setting_dir: setting/
 ---
 
@@ -27,7 +30,9 @@ This is **not a software codebase.** It is a tabletop RPG design project: *Leave
 - [pregenerated_character_options/](pregenerated_character_options/) — one file per pre-gen PC, plus a [README index](pregenerated_character_options/README.md) with the party-shape table, cross-party map, and designer notes (currently v0.2). When adding a pre-gen, add both the file and the table row.
 - [story/](story/) — one file per node (N1–N19), plus a [README index](story/README.md) with the act-grouped node listing, the `GRAPH EDGE LIST`, and the backstory spine / clocks / cultural-care preamble (currently v0.9). The Mermaid story graph is split out into [`story/graph.md`](story/graph.md). When adding/moving/removing a node, update the per-node file, the index edge list, and the Mermaid graph in lockstep.
 - [moot_tasks/](moot_tasks/) — one file per prepped Moot Task (T1–T4), plus a [README index](moot_tasks/README.md) (currently v0.1). Per-task files are optional — the headline overview in [`story/README.md`](story/README.md) under `## THE FOUR MOOT TASKS` is the GM minimum; prep per-task files as table-prep approaches. T1 (`t1-the-drop.md`) is the first prepped entry. T-task outcomes feed forward into story nodes (most consequentially T1 → N4 via the spirit-court).
-- [player_characters/](player_characters/), [setting/](setting/) — empty; **planned per-entry splits.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
+- [player_characters/](player_characters/) — one file per live PC, plus a [README index](player_characters/README.md) (currently v0.1) and a [`party-shape-notes.md`](player_characters/party-shape-notes.md) auspice-shine audit. Live PCs are copies of pre-gens that diverge as the campaign progresses; pre-gens stay canonical and unchanged. Custom PCs follow the same PC Entry Shape. Stub files prefix with `_` (e.g. `_ahroun-stub.md`); rename once locked.
+- [campaign_notes/](campaign_notes/) — one file per played session (`session-N-notes.md`), plus a [README index](campaign_notes/README.md) (currently v0.1) and a copyable [`session-1-notes-template.md`](campaign_notes/session-1-notes-template.md). GM-owned; records what was played (vs. what was planned), outcomes pinned forward, table feedback.
+- [setting/](setting/) — empty; **planned per-entry split.** Confirm with the user before populating; when populating, preserve the entry shapes declared below.
 - [.remember/](.remember/) — for the `remember` skill; gitignored.
 
 No commits yet; no PR/CI workflow established.
@@ -110,6 +115,16 @@ The bold lead-ins (`**Backstory.**`, `**Personality.**`, etc.) are inline emphas
 
 The [pregenerated_character_options/README.md](pregenerated_character_options/README.md) is the human-readable index — the *Party shape at a glance* table is the navigation surface (each burn name links to the per-PC file), plus the cross-party map, designer notes, and TO DO. When you add a pre-gen, add both the file and the table row.
 
+## TTRPG: Player Character Live Document Shape
+
+Once the campaign starts, **live PCs** live in [player_characters/](player_characters/) — one file per PC in actual play. Live PCs start as copies of files from [pregenerated_character_options/](pregenerated_character_options/) and diverge as choices are made at the table. The pre-gens stay canonical and unchanged; write campaign-time updates against the live files.
+
+- **File shape.** Live PCs follow the same PC Entry Shape declared above. Custom-rolled PCs use the same shape.
+- **Mark divergences from the pre-gen** in a small italic block under the H1: e.g. *(Live PC. Updated from pre-gen at Session 0: Signature Gift swapped from Persuasion to Call of the Ridden. Source: [`../pregenerated_character_options/hertz.md`](../pregenerated_character_options/hertz.md).)*
+- **`## Session updates`** is the convention at the bottom of each live PC file — append dated H3 entries as the campaign progresses, linking to the matching `campaign_notes/session-N-notes.md`.
+- **Stub files prefix with `_`** (e.g. `_ahroun-stub.md`) so they sort to the top as visible placeholders. Rename to `<burn-name>.md` once locked.
+- **The [`party-shape-notes.md`](player_characters/party-shape-notes.md)** is the **auspice-shine audit** for the actual playing party — which scenes serve the party shape cleanly, which need broadening, and per-PC gift-to-scene wiring suggestions. Consult before prepping any scene.
+
 ## TTRPG: Story Graph
 
 Every node lives in its own file under [story/](story/) and follows this shape. Preserve it; new nodes should match.
@@ -185,6 +200,15 @@ The skills (`ttrpg-story-graph-layout` in particular) only care about the headli
 - **Australian English** spelling and idiom throughout.
 - **Living-doc pattern.** Every doc opens with a version line (`v0.x`) and closes with a `## TO DO / OPEN QUESTIONS` checklist. On a substantive change, **bump the patch version** and update the relevant checklist items (tick what's now resolved; add what the change opened up).
 - **Tone is calibrated per-spirit / per-NPC.** Honour the calibrations stated in their entries (e.g., the Bunyip-echo voice above; Cooee's "comic-eerie"; Sunny "everything hidden, magnetic"). When in doubt, match the entry; do not impose a generic register.
+
+## TTRPG: Campaign Notes
+
+Session-by-session play logs live in [campaign_notes/](campaign_notes/) — one file per played session, GM-owned.
+
+- **Naming convention:** `session-N-notes.md` where N is the session number.
+- **A pre-filled template** lives at [`session-1-notes-template.md`](campaign_notes/session-1-notes-template.md) — copy it for each new session.
+- **What to record:** date; PCs present; scenes hit in order (with one-line plan-vs-play summary per scene); key player choices; outcomes pinned forward (state flags for future sessions); spirit-side standings; cliffhanger / where we left off; table feedback; TODOs for next prep.
+- **Cross-references** to the canonical design surfaces (story nodes, NPCs, moot tasks) are by relative link. The `campaign_notes/` directory records *what was played*; the rest of the repo records *what was planned*.
 
 ## System notes (W:tA 5e)
 
